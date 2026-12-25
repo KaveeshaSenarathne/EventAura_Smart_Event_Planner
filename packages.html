@@ -1,0 +1,542 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <!-- Cross-Site Scripting (XSS) Protection -->
+    <meta http-equiv="Content-Security-Policy"
+          content="default-src 'self'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://images.pexels.com; frame-src https://www.youtube.com https://www.google.com https://maps.google.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Event Packages | EventAura Smart Event Planner</title>
+
+    <meta name="keywords" content="EventAura, Event Planner, Smart Event Planner,
+    Event Management, Event Booking, Wedding Planning, Birthday Parties,
+    Corporate Events, Event Packages">
+
+    <meta name="description" content="EventAura is a smart event planning
+    application that helps customers explore event packages, book events,
+    calculate budgets, and manage their special occasions.">
+
+   <link rel="icon" type="image/png" href="./images/icons/favicon.png?v=2">
+
+    <script src="script/theme.js"></script>
+    <link rel="stylesheet" href="style/common.css">
+    <link rel="stylesheet" href="style/packages.css">
+
+</head>
+
+<body id="top">
+    <!-- Header & Navigation -->
+    <header>
+
+        <nav class="navbar">
+
+            <a href="index.html" class="logo">
+                <img src="images/icons/logo.png" alt="EventAura Logo">
+            </a>
+
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html" id="about-link">About Us</a></li>
+                <li><a href="about.html#reviews" id="testimonials-link">Testimonials</a></li>
+                <li><a href="packages.html" class="active">Event Packages</a></li>
+                <li><a href="booking.html">Booking</a></li>
+                <li><a href="blog.html">Blog</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
+                <li>
+                    <a href="profile.html" class="nav-icon-link" aria-label="Profile">
+                        <img src="images/icons/profile.png" alt="Profile">
+                    </a>
+                </li>
+                <li>
+                    <button type="button" id="themeToggle" class="theme-toggle"
+                            aria-label="Switch to dark mode"><img src="images/icons/moon.svg" id="themeIcon" alt="" width="22" height="22"></button>
+                </li>
+            </ul>
+        </nav>
+
+    </header>
+
+    <!-- Packages Hero -->
+    <section class="packages-hero">
+
+        <div class="packages-hero-content">
+
+            <span>OUR EVENT PACKAGES</span>
+
+            <h1>Find the Perfect Package for Your Special Day</h1>
+
+            <p>
+                Explore our thoughtfully designed event packages
+                and discover the perfect option for your celebration.
+            </p>
+
+            <a href="#packages" class="package-btn">
+                Explore Packages
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- Introduction -->
+    <section class="packages-intro">
+
+        <span class="section-label">MAKE YOUR MOMENT SPECIAL</span>
+
+        <h2>Beautiful Events Begin With the Right Plan</h2>
+
+        <p>
+            Whether you are planning a wedding, birthday party,
+            or corporate gathering, we offer different packages
+            to help make your event memorable.
+        </p>
+
+    </section>
+
+
+    <!-- Event Packages -->
+    <section class="packages-section" id="packages">
+
+        <!-- Search and Filter -->
+        <form class="package-filter" id="packageFilter" role="search">
+
+            <div class="filter-field">
+                <label for="searchText">Search</label>
+                <input type="search" id="searchText" maxlength="50"
+                       placeholder="e.g. photography">
+            </div>
+
+            <div class="filter-field">
+                <label for="filterType">Event Type</label>
+                <select id="filterType">
+                    <option value="">All event types</option>
+                </select>
+            </div>
+
+            <div class="filter-field">
+                <label for="filterBudget">Budget Range (starting price)</label>
+                <select id="filterBudget">
+                    <option value="">Any budget</option>
+                </select>
+            </div>
+
+            <button type="reset" class="filter-reset">Reset</button>
+
+        </form>
+
+        <p class="filter-status" id="lastSelected" hidden></p>
+        <p class="filter-status" id="resultCount" aria-live="polite"></p>
+        <p class="filter-empty" id="noResults" hidden>
+            No packages match your search. Try another event type or budget,
+            or <a href="contact.html">request a custom package</a>.
+        </p>
+
+        <div class="package-grid">
+
+
+            <!-- Wedding Package -->
+            <article class="package-card" data-package="wedding">
+
+                <div class="package-image">
+                    <img src="https://images.pexels.com/photos/14365414/pexels-photo-14365414.jpeg"
+                         alt="Elegant wedding event decoration">
+                </div>
+
+                <div class="package-content">
+
+                    <span class="package-category">WEDDINGS</span>
+
+                    <h3>Dream Wedding Package</h3>
+
+                    <p>
+                        Create a beautiful and romantic wedding
+                        celebration with carefully planned details.
+                    </p>
+
+                    <ul class="package-features">
+                        <li>Wedding theme selection</li>
+                        <li>Venue decoration planning</li>
+                        <li>Floral arrangement ideas</li>
+                        <li>Guest arrangement planning</li>
+                        <li>Photography coordination</li>
+                    </ul>
+
+                    <div class="package-price">
+                        <span>Contact us for pricing</span>
+                    </div>
+
+                    <a href="booking.html?package=wedding" class="package-btn">
+                        Book This Package
+                    </a>
+
+                </div>
+
+            </article>
+
+
+            <!-- Birthday Package -->
+            <article class="package-card" data-package="birthday">
+
+                <div class="package-image">
+                    <img src="https://images.pexels.com/photos/28757663/pexels-photo-28757663.jpeg"
+                         alt="Colorful birthday party decoration">
+                </div>
+
+                <div class="package-content">
+
+                    <span class="package-category">BIRTHDAYS</span>
+
+                    <h3>Birthday Celebration Package</h3>
+
+                    <p>
+                        Make birthdays more exciting with creative
+                        themes and enjoyable celebration ideas.
+                    </p>
+
+                    <ul class="package-features">
+                        <li>Birthday theme selection</li>
+                        <li>Balloon decoration ideas</li>
+                        <li>Cake table arrangement</li>
+                        <li>Party entertainment planning</li>
+                        <li>Invitation design ideas</li>
+                    </ul>
+
+                    <div class="package-price">
+                        <span>Contact us for pricing</span>
+                    </div>
+
+                    <a href="booking.html?package=birthday" class="package-btn">
+                        Book This Package
+                    </a>
+
+                </div>
+
+            </article>
+
+
+            <!-- Corporate Package -->
+            <article class="package-card" data-package="corporate">
+
+                <div class="package-image">
+                    <img src="https://images.pexels.com/photos/50675/banquet-wedding-society-deco-50675.jpeg"
+                         alt="Professional corporate event setup">
+                </div>
+
+                <div class="package-content">
+
+                    <span class="package-category">CORPORATE EVENTS</span>
+
+                    <h3>Corporate Event Package</h3>
+
+                    <p>
+                        Organize professional business events
+                        with a well-structured planning experience.
+                    </p>
+
+                    <ul class="package-features">
+                        <li>Event theme and concept</li>
+                        <li>Venue arrangement planning</li>
+                        <li>Guest registration planning</li>
+                        <li>Audio-visual coordination</li>
+                        <li>Refreshment arrangement ideas</li>
+                    </ul>
+
+                    <div class="package-price">
+                        <span>Contact us for pricing</span>
+                    </div>
+
+                    <a href="booking.html?package=corporate" class="package-btn">
+                        Book This Package
+                    </a>
+
+                </div>
+
+            </article>
+
+
+            <!-- Premium Package -->
+            <article class="package-card featured-package" data-package="premium">
+
+                <div class="popular-label">SPECIAL PACKAGE</div>
+
+                <div class="package-image">
+                    <img src="https://images.pexels.com/photos/16451001/pexels-photo-16451001.jpeg"
+                         alt="Luxury event venue decoration">
+                </div>
+
+                <div class="package-content">
+
+                    <span class="package-category">ALL CELEBRATIONS</span>
+
+                    <h3>Premium Celebration Package</h3>
+
+                    <p>
+                        Enjoy a more personalized planning experience
+                        for your most important celebrations.
+                    </p>
+
+                    <ul class="package-features">
+                        <li>Personalized event concept</li>
+                        <li>Complete event planning support</li>
+                        <li>Customized decoration ideas</li>
+                        <li>Vendor coordination planning</li>
+                        <li>Event schedule preparation</li>
+                    </ul>
+
+                    <div class="package-price">
+                        <span>Contact us for pricing</span>
+                    </div>
+
+                    <a href="booking.html?package=premium" class="package-btn">
+                        Book This Package
+                    </a>
+
+                </div>
+
+            </article>
+
+        </div>
+
+    </section>
+
+
+    <!-- Custom Package Section -->
+    <section class="custom-package">
+
+        <div class="custom-content">
+
+            <span>YOUR EVENT, YOUR WAY</span>
+
+            <h2>Looking for Something Different?</h2>
+
+            <p>
+                Every celebration is unique. Tell us your ideas
+                and preferences, and explore a customized event
+                package that matches your vision.
+            </p>
+
+            <a href="contact.html" class="custom-btn">
+                Request a Custom Package
+            </a>
+
+        </div>
+
+        <div class="custom-image">
+            <img src="https://images.pexels.com/photos/3947955/pexels-photo-3947955.jpeg"
+                 alt="Beautiful customized event decoration">
+        </div>
+
+    </section>
+
+
+    <!-- FAQ Section -->
+    <section class="package-faq">
+
+        <div class="section-heading">
+
+            <span class="section-label">NEED MORE INFORMATION?</span>
+
+            <h2>Frequently Asked Questions</h2>
+
+            <p>
+                Find answers to some common questions about
+                our event packages.
+            </p>
+
+        </div>
+
+
+        <div class="faq-container">
+
+            <details class="faq-item">
+
+                <summary>Can I customize an event package?</summary>
+
+                <p>
+                    Yes. You can contact us to discuss your preferences
+                    and explore a package that suits your event.
+                </p>
+
+            </details>
+
+
+            <details class="faq-item">
+
+                <summary>How can I book an event package?</summary>
+
+                <p>
+                    Select your preferred package and click the
+                    Book This Package button to visit our booking page.
+                </p>
+
+            </details>
+
+
+            <details class="faq-item">
+
+                <summary>Can I request a package for a different event?</summary>
+
+                <p>
+                    Yes. Contact us with your event details to discuss
+                    suitable planning options.
+                </p>
+
+            </details>
+
+
+            <details class="faq-item">
+
+                <summary>How can I get package pricing?</summary>
+
+                <p>
+                    Each package shows its starting price. Use the booking
+                    form to estimate your total, then contact our team to
+                    confirm the final price.
+                </p>
+
+            </details>
+
+        </div>
+
+    </section>
+
+
+    <!-- Call To Action -->
+    <section class="packages-cta">
+
+        <h2>Ready to Plan Your Next Celebration?</h2>
+
+        <p>
+            Let's turn your ideas into an unforgettable experience.
+        </p>
+
+        <a href="booking.html" class="package-btn">
+            Start Planning Today
+        </a>
+
+    </section>
+    
+    <!-- Footer -->
+    <footer class="site-footer">
+
+        <div class="footer-container">
+
+            <!-- Brand -->
+            <div class="footer-brand">
+
+                <a href="index.html" class="logo">
+                    <img src="images/icons/logo.png" alt="EventAura Logo">
+                </a>
+
+                <p>
+                    Bringing your celebrations to life with creativity,
+                    elegance and unforgettable experiences.
+                </p>
+
+            </div>
+
+
+            <!-- Explore -->
+            <div class="footer-column">
+
+                <h3>Explore</h3>
+
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="packages.html">Event Packages</a></li>
+                    <li><a href="blog.html">Our Blog</a></li>
+                </ul>
+
+            </div>
+
+
+            <!-- Quick Links -->
+            <div class="footer-column">
+
+                <h3>Quick Links</h3>
+
+                <ul>
+                    <li><a href="booking.html">Book an Event</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                    <li><a href="profile.html">My Profile</a></li>
+                </ul>
+
+            </div>
+
+
+            <!-- Social Media -->
+            <div class="footer-column footer-connect">
+
+                <h3>Follow Us</h3>
+
+                <p>Stay connected with EventAura.</p>
+
+                <div class="footer-socials">
+
+                    <!-- Instagram -->
+                    <a href="https://www.instagram.com/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="Instagram">
+
+                        <img src="images/icons/instagram.png" alt="">
+
+                    </a>
+
+                    <!-- Facebook -->
+                    <a href="https://www.facebook.com/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="Facebook">
+
+                        <img src="images/icons/facebook.png" alt="">
+
+                    </a>
+
+                    <!-- TikTok -->
+                    <a href="https://www.tiktok.com/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="TikTok">
+
+                        <img src="images/icons/tiktok.png" alt="">
+
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- Footer Bottom -->
+        <div class="footer-bottom">
+
+            <p>
+                &copy; 2026 EventAura. All Rights Reserved.
+            </p>
+
+            <p class="footer-credit">
+                Designed with care for your special moments.
+            </p>
+
+            <a href="#top" class="back-to-top"
+            aria-label="Back to top">
+                &uarr;
+            </a>
+
+        </div>
+
+    </footer>
+
+    <script src="script/navigation.js"></script>
+    <script src="script/data.js"></script>
+    <script src="script/utils.js"></script>
+    <script src="script/packages.js"></script>
+</body>
+</html>

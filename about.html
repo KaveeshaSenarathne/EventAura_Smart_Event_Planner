@@ -1,0 +1,732 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <!-- Cross-Site Scripting (XSS) Protection -->
+    <meta http-equiv="Content-Security-Policy"
+      content="default-src 'self'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: blob: https://images.pexels.com https://drive.google.com https://lh3.googleusercontent.com; frame-src https://www.youtube.com https://www.google.com https://maps.google.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>About Us | EventAura Smart Event Planner</title>
+
+    <meta name="keywords" content="EventAura, Event Planner, Smart Event Planner,
+    Event Management, Event Booking, Wedding Planning, Birthday Parties,
+    Corporate Events, Event Packages">
+
+    <meta name="description" content="EventAura is a smart event planning
+    application that helps customers explore event packages, book events,
+    calculate budgets, and manage their special occasions.">
+
+   <link rel="icon" type="image/png" href="./images/icons/favicon.png?v=2">
+
+    <script src="script/theme.js"></script>
+    <link rel="stylesheet" href="style/common.css">
+    <link rel="stylesheet" href="style/about.css">
+
+</head>
+
+<body id="top">
+    <!-- Header & Navigation -->
+    <header>
+
+        <nav class="navbar">
+
+            <a href="index.html" class="logo">
+                <img src="images/icons/logo.png" alt="EventAura Logo">
+            </a>
+
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html" id="about-link" class="active">About Us</a></li>
+                <li><a href="#reviews" id="testimonials-link">Testimonials</a></li>
+                <li><a href="packages.html">Event Packages</a></li>
+                <li><a href="booking.html">Booking</a></li>
+                <li><a href="blog.html">Blog</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
+                <li>
+                    <a href="profile.html" class="nav-icon-link" aria-label="Profile">
+                        <img src="images/icons/profile.png" alt="Profile">
+                    </a>
+                </li>
+                <li>
+                    <button type="button" id="themeToggle" class="theme-toggle"
+                            aria-label="Switch to dark mode"><img src="images/icons/moon.svg" id="themeIcon" alt="" width="22" height="22"></button>
+                </li>
+            </ul>
+        </nav>
+    </header>
+    <!-- About Hero Section -->
+    <section class="about-hero">
+
+        <div class="about-hero-content">
+
+            <span>GET TO KNOW US</span>
+
+            <h1>Every Celebration Has a Story</h1>
+
+            <p>
+                We turn your special moments into beautiful memories
+                through creativity, thoughtful planning, and attention
+                to every little detail.
+            </p>
+
+            <a href="booking.html" class="about-btn">Plan Your Event</a>
+
+        </div>
+
+    </section>
+
+
+    <!-- Our Story Section -->
+    <section class="story-section">
+
+        <div class="story-image">
+            <img src="https://images.pexels.com/photos/33138759/pexels-photo-33138759.jpeg"
+                 alt="Beautifully decorated event venue">
+        </div>
+
+        <div class="story-content">
+
+            <span class="section-label">OUR STORY</span>
+
+            <h2>Making Your Special Moments Unforgettable</h2>
+
+            <p>
+                EventAura is a creative event planning platform
+                designed to make organizing special occasions easier
+                and more enjoyable.
+            </p>
+
+            <p>
+                From beautiful weddings and joyful birthday parties
+                to professional corporate events, we bring ideas
+                together to create memorable celebrations.
+            </p>
+
+            <p>
+                Our goal is to help every customer plan an event
+                that reflects their personality, style, and vision.
+            </p>
+
+            <a href="packages.html" class="about-btn">
+                Explore Our Packages
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- Event Video Section -->
+    <section class="video-section">
+
+        <div class="section-heading">
+
+            <span class="section-label">A GLIMPSE OF OUR WORLD</span>
+
+            <h2>Moments Worth Celebrating</h2>
+
+            <p>
+                Discover the beauty of thoughtfully planned events
+                and get inspired for your next celebration.
+            </p>
+
+        </div>
+
+
+        <div class="video-container">
+
+            <iframe
+                src="https://www.youtube.com/embed/Co2Ot_nnI-8"
+                title="About EventAura"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                allowfullscreen>
+            </iframe>
+
+        </div>
+
+        <p class="video-caption">
+            Beautiful celebrations begin with a beautiful plan.
+        </p>
+
+    </section>
+
+
+    <!-- Mission and Vision Section -->
+    <section class="mission-section">
+
+        <div class="mission-card">
+
+            <div class="mission-image">
+                <img src="https://images.pexels.com/photos/6794604/pexels-photo-6794604.jpeg"
+                     alt="Elegant wedding table decoration">
+            </div>
+
+            <div class="mission-content">
+
+                <span class="section-label">OUR MISSION</span>
+
+                <h2>Creating Meaningful Experiences</h2>
+
+                <p>
+                    Our mission is to simplify event planning by
+                    providing creative ideas, convenient packages,
+                    and a smooth booking experience for every customer.
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <div class="mission-card">
+
+            <div class="mission-image">
+                <img src="https://images.pexels.com/photos/14703685/pexels-photo-14703685.jpeg"
+                     alt="Beautiful outdoor celebration">
+            </div>
+
+            <div class="mission-content">
+
+                <span class="section-label">OUR VISION</span>
+
+                <h2>Making Every Moment Special</h2>
+
+                <p>
+                    Our vision is to become a trusted event planning
+                    platform where people can discover inspiration
+                    and organize unforgettable celebrations with ease.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Why Choose Us Section -->
+
+    <section class="why-section">
+
+        <div class="section-heading">
+
+            <span class="section-label">WHY EVENTAURA?</span>
+
+            <h2>What Makes Us Special?</h2>
+
+            <p>
+                We focus on making your event planning experience
+                simple, creative, and enjoyable.
+            </p>
+
+        </div>
+
+        <div class="features-container">
+
+            <div class="feature-card">
+
+                <div class="feature-image">
+                    <img src="https://images.pexels.com/photos/35051539/pexels-photo-35051539.jpeg"
+                        alt="Creative event decoration">
+                </div>
+
+                <div class="feature-content">
+                    <h3>Creative Ideas</h3>
+
+                    <p>
+                        Discover unique themes and fresh ideas
+                        for your special occasions.
+                    </p>
+                </div>
+
+            </div>
+
+
+            <div class="feature-card">
+
+                <div class="feature-image">
+                    <img src="https://images.pexels.com/photos/7103713/pexels-photo-7103713.jpeg"
+                        alt="Professional event planning">
+                </div>
+
+                <div class="feature-content">
+                    <h3>Easy Planning</h3>
+
+                    <p>
+                        Organize your event conveniently with
+                        our simple planning process.
+                    </p>
+                </div>
+
+            </div>
+
+
+            <div class="feature-card">
+
+                <div class="feature-image">
+                    <img src="https://images.pexels.com/photos/13629038/pexels-photo-13629038.jpeg"
+                        alt="Beautiful event setup">
+                </div>
+
+                <div class="feature-content">
+                    <h3>Flexible Packages</h3>
+
+                    <p>
+                        Explore different event packages
+                        to match your needs and preferences.
+                    </p>
+                </div>
+
+            </div>
+
+
+            <div class="feature-card">
+
+                <div class="feature-image">
+                    <img src="images/about/image7.jpg"
+                        alt="Beautiful wedding celebration">
+                </div>
+
+                <div class="feature-content">
+                    <h3>Beautiful Memories</h3>
+
+                    <p>
+                        Make every celebration meaningful
+                        and memorable.
+                    </p>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- Client Reviews Section -->
+
+    <section class="reviews-section" id="reviews">
+
+        <!-- Section Heading -->
+
+        <div class="section-heading">
+
+            <span class="section-label">CLIENT TESTIMONIALS</span>
+
+            <h2>What Our Clients Say</h2>
+
+            <p>
+                Discover what our clients think about their
+                unforgettable experiences with EventAura.
+            </p>
+
+        </div>
+
+
+        <!-- Reviews Header -->
+
+        <div class="reviews-header">
+
+            <a href="#add-review" class="add-review-btn">
+                + Add Your Review
+            </a>
+
+        </div>
+
+        <!-- Reviews Slider -->
+
+        <div class="reviews-slider-wrapper">
+
+            <!-- Previous Arrow -->
+
+            <button type="button"
+                    class="review-arrow left-arrow"
+                    id="prev-review">
+                &#10094;
+            </button>
+
+
+            <!-- Review Cards Container -->
+
+            <div class="reviews-slider" id="review-slider">
+
+                <!-- Review 1 -->
+
+                <article class="review-card" id="review1">
+
+                    <div class="review-stars">★★★★★</div>
+
+                    <p class="review-text">
+                        "EventAura made our wedding day truly special.
+                        Everything was beautifully organized and
+                        perfectly planned. We couldn't have asked
+                        for a better experience."
+                    </p>
+
+                    <div class="reviewer-info">
+
+                        <img src="https://images.pexels.com/photos/1520760/pexels-photo-1520760.jpeg"
+                            alt="Sarah Johnson">
+
+                        <div>
+                            <h3>Sarah Johnson</h3>
+                            <span>Wedding Celebration</span>
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+                <!-- Review 2 -->
+
+                <article class="review-card" id="review2">
+
+                    <div class="review-stars">★★★★★</div>
+
+                    <p class="review-text">
+                        "The birthday party decorations were amazing.
+                        The team understood exactly what we wanted.
+                        Highly recommended for special occasions!"
+                    </p>
+
+                    <div class="reviewer-info">
+
+                        <img src="https://images.pexels.com/photos/733872/pexels-photo-733872.jpeg"
+                            alt="Emily Brown">
+
+                        <div>
+                            <h3>Emily Brown</h3>
+                            <span>Birthday Celebration</span>
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+                <!-- Review 3 -->
+
+                <article class="review-card" id="review3">
+
+                    <div class="review-stars">★★★★★</div>
+
+                    <p class="review-text">
+                        "A wonderful experience from start to finish.
+                        Our corporate event looked professional
+                        and elegant. Everything was perfectly managed."
+                    </p>
+
+                    <div class="reviewer-info">
+
+                        <img src="https://images.pexels.com/photos/2379004/pexels-photo-2379004.jpeg"
+                            alt="David Wilson">
+
+                        <div>
+                            <h3>David Wilson</h3>
+                            <span>Corporate Event</span>
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+                <!-- Review 4 -->
+
+                <article class="review-card" id="review4">
+
+                    <div class="review-stars">★★★★</div>
+
+                    <p class="review-text">
+                        "The event planning process was simple
+                        and stress-free. Everything looked beautiful
+                        on our special day. Thank you, EventAura!"
+                    </p>
+
+                    <div class="reviewer-info">
+
+                        <img src="https://images.pexels.com/photos/415829/pexels-photo-415829.jpeg"
+                            alt="Olivia Martin">
+
+                        <div>
+                            <h3>Olivia Martin</h3>
+                            <span>Engagement Celebration</span>
+                        </div>
+
+                    </div>
+
+                </article>
+
+            </div>
+
+
+            <!-- Next Arrow -->
+
+            <button type="button"
+                    class="review-arrow right-arrow"
+                    id="next-review">
+                &#10095;
+            </button>
+
+        </div>
+
+
+        <!-- Add Review Form -->
+
+        <div class="add-review-section" id="add-review">
+
+            <h2>Share Your Experience</h2>
+
+            <p>
+                We would love to hear about your event experience.
+            </p>
+
+
+            <form class="review-form">
+
+                <!-- Customer Name -->
+
+                <div class="form-group">
+
+                    <label for="review-name">Your Name</label>
+
+                    <input type="text"
+                        id="review-name"
+                        name="review-name"
+                        maxlength="60"
+                        placeholder="Enter your name"
+                        required>
+
+                </div>
+
+
+                <!-- Event Type -->
+
+                <div class="form-group">
+
+                    <label for="event-type">Event Type</label>
+
+                    <select id="event-type"
+                            name="event-type"
+                            required>
+
+                        <option value="">Select event type</option>
+                        <option value="Wedding">Wedding</option>
+                        <option value="Birthday">Birthday</option>
+                        <option value="Corporate Event">Corporate Event</option>
+                        <option value="Engagement">Engagement</option>
+                        <option value="Other">Other</option>
+
+                    </select>
+
+                </div>
+
+
+                <!-- Customer Rating -->
+
+                <div class="form-group">
+
+                    <label for="rating">Your Rating</label>
+
+                    <select id="rating" name="rating" required>
+
+                        <option value="">Select your rating</option>
+                        <option value="5">★★★★★ - Excellent</option>
+                        <option value="4">★★★★ - Very Good</option>
+                        <option value="3">★★★ - Good</option>
+                        <option value="2">★★ - Fair</option>
+                        <option value="1">★ - Poor</option>
+
+                    </select>
+
+                </div>
+
+
+                <!-- Customer Photo (optional) -->
+
+                <div class="form-group">
+
+                    <label for="review-photo">Your Photo (optional)</label>
+
+                    <input type="file"
+                           id="review-photo"
+                           name="review-photo"
+                           accept="image/png,image/jpeg,image/webp">
+
+                    <img id="reviewPhotoPreview"
+                         class="photo-preview"
+                         alt="Preview of your photo"
+                         hidden>
+
+                </div>
+
+
+                <!-- Review Message -->
+
+                <div class="form-group">
+
+                    <label for="review-message">Your Review</label>
+
+                    <textarea id="review-message"
+                            name="review-message"
+                            maxlength="500"
+                            rows="5"
+                            placeholder="Write your experience..."
+                            required></textarea>
+
+                </div>
+
+
+                <!-- Submit Button -->
+
+                <button type="submit" class="submit-review-btn">
+                    Submit Review
+                </button>
+
+                <p id="reviewMessage" class="form-status" role="status"></p>
+
+            </form>
+
+        </div>
+
+    </section>
+
+
+    <!-- Call To Action Section -->
+    <section class="about-cta">
+
+        <h2>Let's Make Your Dream Event a Reality</h2>
+
+        <p>
+            Start planning your next unforgettable celebration with us.
+        </p>
+
+        <a href="booking.html" class="about-btn">
+            Book Your Event
+        </a>
+
+    </section>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+
+        <div class="footer-container">
+
+            <!-- Brand -->
+            <div class="footer-brand">
+
+                <a href="index.html" class="logo">
+                    <img src="images/icons/logo.png" alt="EventAura Logo">
+                </a>
+
+                <p>
+                    Bringing your celebrations to life with creativity,
+                    elegance and unforgettable experiences.
+                </p>
+
+            </div>
+
+
+            <!-- Explore -->
+            <div class="footer-column">
+
+                <h3>Explore</h3>
+
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="packages.html">Event Packages</a></li>
+                    <li><a href="blog.html">Our Blog</a></li>
+                </ul>
+
+            </div>
+
+
+            <!-- Quick Links -->
+            <div class="footer-column">
+
+                <h3>Quick Links</h3>
+
+                <ul>
+                    <li><a href="booking.html">Book an Event</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                    <li><a href="profile.html">My Profile</a></li>
+                </ul>
+
+            </div>
+
+
+            <!-- Social Media -->
+            <div class="footer-column footer-connect">
+
+                <h3>Follow Us</h3>
+
+                <p>Stay connected with EventAura.</p>
+
+                <div class="footer-socials">
+
+                    <!-- Instagram -->
+                    <a href="https://www.instagram.com/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="Instagram">
+
+                        <img src="images/icons/instagram.png" alt="">
+
+                    </a>
+
+                    <!-- Facebook -->
+                    <a href="https://www.facebook.com/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="Facebook">
+
+                        <img src="images/icons/facebook.png" alt="">
+
+                    </a>
+
+                    <!-- TikTok -->
+                    <a href="https://www.tiktok.com/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="TikTok">
+
+                        <img src="images/icons/tiktok.png" alt="">
+
+                    </a>
+
+                </div>
+
+            </div>
+        </div>
+
+        <!-- Footer Bottom -->
+        <div class="footer-bottom">
+
+            <p>
+                &copy; 2026 EventAura. All Rights Reserved.
+            </p>
+
+            <p class="footer-credit">
+                Designed with care for your special moments.
+            </p>
+
+            <a href="#top" class="back-to-top"
+            aria-label="Back to top">
+                &uarr;
+            </a>
+
+        </div>
+
+    </footer>  
+
+    <script src="script/navigation.js"></script>
+    <script src="script/data.js"></script>
+    <script src="script/utils.js"></script>
+    <script src="script/forms.js"></script>
+</body>
+</html>

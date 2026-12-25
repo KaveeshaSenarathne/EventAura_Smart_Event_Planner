@@ -1,0 +1,568 @@
+/* ----- Hero Section ----- */
+
+.booking-hero {
+    min-height: 320px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 45px var(--gutter);
+
+    background:
+        linear-gradient(
+            var(--overlay),
+            var(--overlay)
+        ),
+        url("https://images.pexels.com/photos/10354956/pexels-photo-10354956.jpeg");
+
+    background-size: cover;
+    background-position: center;
+}
+
+.booking-hero-content {
+    max-width: 750px;
+}
+
+.booking-hero-content span {
+    color: var(--accent-on-dark);
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 3px;
+}
+
+.booking-hero-content h1 {
+    color: var(--white);
+    font-family: var(--font-heading);
+    font-size: 34px;
+    margin: 18px 0;
+}
+
+.booking-hero-content p {
+    color: var(--text-on-dark);
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+
+/* ----- Introduction ----- */
+
+.booking-intro {
+    text-align: center;
+    padding: var(--section-space) var(--gutter);
+    background: var(--warm-ivory);
+}
+
+.booking-intro h2 {
+    color: var(--deep-plum);
+    font-family: var(--font-heading);
+    font-size: 27px;
+    margin: 15px 0;
+}
+
+.booking-intro p {
+    max-width: 700px;
+    margin: auto;
+    color: var(--charcoal);
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+
+/* ----- Package Assistance ----- */
+
+.package-help {
+    margin-top: 30px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+}
+
+.package-help p {
+    color: var(--charcoal);
+    font-size: 14px;
+}
+
+.package-help-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+
+    padding: 12px 25px;
+
+    background-color: var(--rose-gold);
+    color: var(--white);
+
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 500;
+
+    border-radius: 5px;
+    border: 1px solid var(--rose-gold);
+
+    transition: all 0.3s ease;
+}
+
+.package-help-btn:hover {
+    background-color: var(--plum-surface);
+    border-color: var(--plum-surface);
+    transform: translateY(-3px);
+}
+
+
+/* ----- Booking Form Section ----- */
+
+.booking-section {
+    padding: var(--section-space) var(--gutter);
+    background: var(--soft-lavender);
+}
+
+.booking-container {
+    max-width: 1000px;
+    margin: auto;
+    background: var(--blush-pink);
+    padding: 23px 18px;
+    border-radius: 14px;
+    box-shadow: var(--shadow-soft);
+}
+
+.booking-form-heading {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.booking-form-heading h2 {
+    color: var(--deep-plum);
+    font-family: var(--font-heading);
+    font-size: 27px;
+    margin-bottom: 12px;
+}
+
+.booking-form-heading p {
+    color: var(--charcoal);
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+
+/* ----- Form Sections ----- */
+
+.form-section {
+    padding: 25px 0;
+    border-bottom: 1px solid var(--border);
+}
+
+.form-section h3 {
+    color: var(--deep-plum);
+    font-family: var(--font-heading);
+    font-size: 20px;
+    margin-bottom: 25px;
+}
+
+.form-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 18px;
+}
+
+.form-group label {
+    color: var(--deep-plum);
+    font-size: 13px;
+    font-weight: 500;
+    margin-bottom: 9px;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    min-height: 50px;
+    padding: 13px 15px;
+    border: 1px solid var(--border);
+    border-radius: 7px;
+    background: var(--warm-ivory);
+    color: var(--charcoal);
+    font-family: var(--font-body);
+    font-size: 16px; /* prevents zoom-on-focus on phones */
+    outline: none;
+    transition: 0.3s;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    border-color: var(--rose-gold);
+    box-shadow: 0 0 5px rgba(183, 110, 121, 0.2);
+}
+
+.form-group textarea {
+    resize: vertical;
+}
+
+
+/* ----- Terms Section ----- */
+
+.terms-section {
+    padding: 25px 0;
+}
+
+.terms-label {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    color: var(--charcoal);
+    font-size: 12px;
+    line-height: 1.7;
+    cursor: pointer;
+}
+
+.terms-label input {
+    flex-shrink: 0;
+    margin-top: 4px;
+    accent-color: var(--deep-plum);
+}
+
+
+/* ----- Submit Button ----- */
+
+.booking-submit {
+    text-align: center;
+    padding-top: 15px;
+}
+
+.booking-submit-btn {
+    width: 100%;
+    max-width: 350px;
+    padding: 15px 25px;
+    background: var(--rose-gold);
+    color: var(--white);
+    border: none;
+    border-radius: 7px;
+    font-family: var(--font-body);
+    font-size: 14px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.booking-submit-btn:hover {
+    background: var(--plum-surface);
+}
+
+.booking-message {
+    margin-top: 18px;
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+
+/* ----- Booking Process ----- */
+
+.booking-process {
+    padding: var(--section-space) var(--gutter);
+    background: var(--warm-ivory);
+}
+
+.process-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 25px;
+}
+
+.process-card {
+    background: var(--blush-pink);
+    padding: 30px 25px;
+    border-radius: 12px;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.process-card:hover {
+    transform: translateY(-5px);
+    background: var(--soft-lavender);
+}
+
+.process-number {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    background: var(--rose-gold);
+    color: var(--white);
+    font-weight: 600;
+    margin-bottom: 20px;
+}
+
+.process-card h3 {
+    color: var(--deep-plum);
+    font-family: var(--font-heading);
+    font-size: 20px;
+    margin-bottom: 12px;
+}
+
+.process-card p {
+    color: var(--charcoal);
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+
+/* ----- Closing Section ----- */
+
+.booking-closing {
+    text-align: center;
+    padding: 60px 20px;
+    background-color: var(--plum-surface);
+}
+
+.booking-closing h2 {
+    font-family: var(--font-heading);
+    color: var(--white);
+    font-size: 27px;
+    margin-bottom: 15px;
+}
+
+.booking-closing p {
+    max-width: 700px;
+    margin: auto;
+    color: var(--white);
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+
+/* =====================================
+   Responsive With Tablet
+===================================== */
+
+@media (min-width: 600px) {
+
+    .booking-hero {
+        min-height: 340px;
+        padding: 55px var(--gutter);
+    }
+
+    .booking-hero-content h1 {
+        font-size: 42px;
+    }
+
+    .booking-intro h2 {
+        font-size: 34px;
+    }
+
+    .booking-container {
+        padding: 35px;
+    }
+
+    .booking-form-heading h2,
+    .booking-closing h2 {
+        font-size: 34px;
+    }
+
+    .form-section h3 {
+        font-size: 20px;
+    }
+
+    .form-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 20px;
+    }
+
+    .form-group input,
+    .form-group select,
+    .form-group textarea {
+        min-height: 0;
+        font-size: 14px;
+    }
+
+    .process-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    /* third card fills the second row */
+    .process-card:last-child {
+        grid-column: 1 / -1;
+    }
+
+}
+
+
+/* =====================================
+   Responsive With Desktop
+===================================== */
+
+@media (min-width: 1024px) {
+
+    .booking-hero {
+        min-height: 350px;
+        padding: 60px var(--gutter);
+    }
+
+    .booking-hero-content h1 {
+        font-size: 48px;
+    }
+
+    .booking-intro {
+        padding: 65px var(--gutter);
+    }
+
+    .booking-section {
+        padding: 70px var(--gutter);
+    }
+
+    .booking-container {
+        padding: 45px;
+    }
+
+    .booking-process {
+        padding: 75px var(--gutter);
+    }
+
+    .process-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+
+    .process-card:last-child {
+        grid-column: auto;
+    }
+
+}
+
+/* ----- Saved details, services and summary ----- */
+
+.saved-tools {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+}
+
+.tool-btn {
+    min-height: 44px;
+    padding: 9px 18px;
+    border: 1px solid var(--rose-gold);
+    border-radius: 6px;
+    background: var(--warm-ivory);
+    color: var(--deep-plum);
+    font-size: 13px;
+    cursor: pointer;
+}
+
+.tool-btn:hover {
+    background: var(--rose-gold);
+    color: var(--white);
+}
+
+.add-row {
+    display: flex;
+    gap: 10px;
+}
+
+.add-row select,
+.add-row input {
+    flex: 1;
+    min-width: 0;
+}
+
+.service-list {
+    list-style: none;
+}
+
+.service-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 8px;
+    padding: 10px 14px;
+    background: var(--warm-ivory);
+    border: 1px solid var(--border);
+    border-radius: 7px;
+    font-size: 13px;
+    overflow-wrap: anywhere;
+}
+
+.remove-service {
+    min-height: 36px;
+    padding: 5px 12px;
+    border: none;
+    border-radius: 5px;
+    background: var(--rose-gold);
+    color: var(--white);
+    cursor: pointer;
+}
+
+.no-services {
+    color: var(--text-muted);
+    font-size: 13px;
+}
+
+.booking-summary {
+    margin-top: 25px;
+    padding: 20px;
+    background: var(--warm-ivory);
+    border: 2px solid var(--rose-gold);
+    border-radius: 10px;
+    font-size: 13px;
+    overflow-wrap: anywhere;
+}
+
+.booking-summary h3 {
+    margin-bottom: 15px;
+    color: var(--deep-plum);
+    font-size: 20px;
+}
+
+.summary-row {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    padding: 5px 0;
+}
+
+.summary-row dt {
+    color: var(--text-muted);
+}
+
+.summary-row dd {
+    text-align: right;
+}
+
+.summary-costs {
+    list-style: none;
+    margin-top: 10px;
+    padding-top: 10px;
+    border-top: 1px solid var(--border);
+}
+
+.summary-total {
+    margin-top: 10px;
+    padding-top: 12px;
+    border-top: 2px solid var(--border);
+    color: var(--deep-plum);
+    font-size: 18px;
+}
+
+.budget-warning {
+    margin-top: 10px;
+    color: #A32035;
+    font-weight: 600;
+}
+
+[data-theme="dark"] .budget-warning {
+    color: #FF9AA8;
+}
+
+.summary-note {
+    margin-top: 10px;
+    color: var(--text-muted);
+    font-size: 12px;
+}

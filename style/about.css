@@ -1,0 +1,691 @@
+/* ----- Hero Section ----- */
+
+.about-hero {
+    min-height: 380px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 50px var(--gutter);
+
+    background:
+        linear-gradient(
+            var(--overlay),
+            var(--overlay)
+        ),
+        url("https://images.pexels.com/photos/7856735/pexels-photo-7856735.jpeg");
+
+    background-size: cover;
+    background-position: center;
+}
+
+.about-hero-content {
+    max-width: 800px;
+}
+
+.about-hero-content span {
+    color: var(--accent-on-dark);
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 3px;
+}
+
+.about-hero-content h1 {
+    color: var(--white);
+    font-family: var(--font-heading);
+    font-size: 34px;
+    margin: 20px 0;
+}
+
+.about-hero-content p {
+    color: var(--text-on-dark);
+    line-height: 1.8;
+    margin-bottom: 30px;
+    font-size: 15px;
+}
+
+
+/* ----- Common Button ----- */
+
+.about-btn {
+    display: inline-block;
+    padding: 13px 28px;
+    background: var(--rose-gold);
+    color: var(--white);
+    text-decoration: none;
+    border-radius: 6px;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.about-btn:hover {
+    background: var(--plum-surface);
+}
+
+
+/* ----- Our Story Section ----- */
+
+.story-section {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    align-items: center;
+    gap: 30px;
+    padding: var(--section-space) var(--gutter);
+    background: var(--warm-ivory);
+}
+
+.story-image img {
+    width: 100%;
+    height: 280px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.story-content h2 {
+    color: var(--deep-plum);
+    font-family: var(--font-heading);
+    font-size: 27px;
+    margin: 18px 0;
+}
+
+.story-content p {
+    color: var(--charcoal);
+    font-size: 14px;
+    line-height: 1.9;
+    margin-bottom: 15px;
+}
+
+.story-content .about-btn {
+    margin-top: 15px;
+}
+
+
+/* ----- Video Section ----- */
+
+.video-section {
+    padding: var(--section-space) var(--gutter);
+    text-align: center;
+    background: var(--soft-lavender);
+}
+
+.video-container {
+    max-width: 900px;
+    margin: auto;
+    overflow: hidden;
+    border-radius: 14px;
+    background: var(--plum-surface);
+    box-shadow: var(--shadow-soft);
+}
+
+.video-container iframe {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 16 / 9;
+    border: none;
+}
+
+.video-caption {
+    color: var(--deep-plum);
+    font-family: var(--font-heading);
+    font-style: italic;
+    margin-top: 20px;
+}
+
+
+/* ----- Mission and Vision Section ----- */
+
+.mission-section {
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+    padding: var(--section-space) var(--gutter);
+    background: var(--warm-ivory);
+}
+
+.mission-card {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    align-items: center;
+    gap: 25px;
+}
+
+.mission-image img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.mission-content {
+    padding: 10px 0;
+}
+
+.mission-content h2 {
+    color: var(--deep-plum);
+    font-family: var(--font-heading);
+    font-size: 27px;
+    margin: 15px 0;
+}
+
+.mission-content p {
+    color: var(--charcoal);
+    font-size: 14px;
+    line-height: 1.9;
+}
+
+
+/* ----- Why Choose Us Section ----- */
+
+.why-section {
+    padding: var(--section-space) var(--gutter);
+    background: var(--soft-lavender);
+}
+
+.features-container {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 22px;
+}
+
+.feature-card {
+    background: var(--blush-pink);
+    border-radius: 14px;
+    overflow: hidden;
+    transition: 0.3s ease;
+}
+
+.feature-card:hover {
+    transform: translateY(-8px);
+    box-shadow: var(--shadow-hover);
+}
+
+.feature-image {
+    width: 100%;
+    height: 220px;
+    overflow: hidden;
+}
+
+.feature-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+}
+
+.feature-card:hover .feature-image img {
+    transform: scale(1.08);
+}
+
+.feature-content {
+    padding: 25px 18px;
+    text-align: center;
+}
+
+.feature-content h3 {
+    color: var(--deep-plum);
+    font-size: 20px;
+    margin-bottom: 12px;
+}
+
+.feature-content p {
+    color: var(--charcoal);
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+
+/* ----- Client Reviews Section ----- */
+
+.reviews-section {
+    padding: var(--section-space) var(--gutter);
+    background: var(--warm-ivory);
+}
+
+.reviews-header {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    gap: 18px;
+    margin: 45px 0 30px;
+}
+
+.add-review-btn {
+    display: inline-block;
+    padding: 12px 25px;
+    background: var(--rose-gold);
+    color: var(--white);
+    text-decoration: none;
+    border-radius: 6px;
+    font-size: 13px;
+    transition: 0.3s ease;
+}
+
+.add-review-btn:hover {
+    background: var(--plum-surface);
+    transform: translateY(-3px);
+}
+
+
+/* ----- Reviews Slider ----- */
+
+.reviews-slider-wrapper {
+    position: relative;
+    display: flex;
+    align-items: center;
+    width: 100%;
+    max-width: 85%;
+    margin: 40px auto;
+}
+
+.reviews-slider {
+    display: flex;
+    gap: 20px;
+    width: 100%;
+    padding: 12px 3px 25px;
+    overflow-x: auto;
+    scroll-behavior: smooth;
+    scroll-snap-type: x mandatory;
+    overscroll-behavior-x: contain;
+    scrollbar-width: none;
+}
+
+.reviews-slider::-webkit-scrollbar {
+    display: none;
+}
+
+.review-card {
+    flex: 0 0 100%;
+    min-width: 0;
+    min-height: 280px;
+    padding: 25px;
+    background-color: var(--blush-pink);
+    border-radius: 15px;
+    box-shadow: var(--shadow-soft);
+    scroll-snap-align: start;
+    scroll-margin-left: 3px;
+    transition: transform 0.3s ease;
+}
+
+.review-card:hover {
+    transform: translateY(-6px);
+}
+
+.review-stars {
+    color: var(--rose-gold);
+    font-size: 22px;
+    letter-spacing: 3px;
+    margin-bottom: 18px;
+}
+
+.review-text {
+    color: var(--charcoal);
+    font-size: 13px;
+    line-height: 1.9;
+}
+
+.reviewer-info {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-top: 20px;
+    padding-top: 18px;
+    border-top: 1px solid var(--border);
+}
+
+.reviewer-info img {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.reviewer-info h3 {
+    color: var(--deep-plum);
+    font-size: 14px;
+    margin-bottom: 5px;
+}
+
+.reviewer-info span {
+    color: var(--rose-gold);
+    font-size: 12px;
+}
+
+
+/* ----- Slider Navigation Arrows ----- */
+
+.review-arrow {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    z-index: 2;
+
+    width: 40px;
+    height: 40px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    border: none;
+    border-radius: 50%;
+    background-color: var(--rose-gold);
+    color: var(--white);
+
+    font-size: 20px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.review-arrow:hover {
+    background-color: var(--plum-surface);
+    transform: translateY(-50%) scale(1.1);
+}
+
+.left-arrow {
+    left: -20px;
+}
+
+.right-arrow {
+    right: -20px;
+}
+
+
+/* ----- Add Review Form ----- */
+
+.add-review-section {
+    max-width: 700px;
+    margin: 55px auto 0;
+    padding: 25px 18px;
+    background: var(--blush-pink);
+    border-radius: 12px;
+    box-shadow: var(--shadow-soft);
+}
+
+.add-review-section h2 {
+    color: var(--deep-plum);
+    font-family: var(--font-heading);
+    font-size: 27px;
+    text-align: center;
+    margin-bottom: 12px;
+}
+
+.add-review-section > p {
+    color: var(--charcoal);
+    font-size: 14px;
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.review-form .form-group {
+    margin-bottom: 20px;
+}
+
+.review-form label {
+    display: block;
+    color: var(--deep-plum);
+    font-size: 13px;
+    font-weight: 500;
+    margin-bottom: 8px;
+}
+
+.review-form input,
+.review-form select,
+.review-form textarea {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    background: var(--warm-ivory);
+    color: var(--charcoal);
+    font-family: var(--font-body);
+    font-size: 16px; /* prevents zoom-on-focus on phones */
+    outline: none;
+}
+
+.review-form input:focus,
+.review-form select:focus,
+.review-form textarea:focus {
+    border-color: var(--rose-gold);
+}
+
+.review-form textarea {
+    resize: vertical;
+}
+
+.submit-review-btn {
+    width: 100%;
+    padding: 14px;
+    border: none;
+    border-radius: 6px;
+    background: var(--rose-gold);
+    color: var(--white);
+    font-family: var(--font-body);
+    font-size: 14px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.submit-review-btn:hover {
+    background: var(--plum-surface);
+}
+
+
+/* ----- Call To Action Section ----- */
+
+.about-cta {
+    text-align: center;
+    padding: var(--section-space) var(--gutter);
+    background: var(--plum-surface);
+}
+
+.about-cta h2 {
+    color: var(--white);
+    font-family: var(--font-heading);
+    font-size: 27px;
+    margin-bottom: 15px;
+}
+
+.about-cta p {
+    color: var(--text-on-dark);
+    font-size: 14px;
+    margin-bottom: 25px;
+}
+
+.about-cta .about-btn {
+    background: var(--rose-gold);
+}
+
+.about-cta .about-btn:hover {
+    background: var(--white);
+    color: var(--plum-surface);
+}
+
+
+/* =====================================
+   Responsive With Tablet 
+===================================== */
+
+@media (min-width: 600px) {
+
+    .about-hero {
+        min-height: 420px;
+        padding: 60px var(--gutter);
+    }
+
+    .about-hero-content h1 {
+        font-size: 42px;
+    }
+
+    .story-section {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .story-image img {
+        height: 400px;
+    }
+
+    .story-content h2 {
+        font-size: 34px;
+    }
+
+    .mission-card {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .mission-card:nth-child(even) .mission-image {
+        order: 2;
+    }
+
+    .mission-image img {
+        height: 300px;
+    }
+
+    .mission-content {
+        padding: 20px;
+    }
+
+    .mission-content h2 {
+        font-size: 34px;
+    }
+
+    .features-container {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .feature-image {
+        height: 190px;
+    }
+
+    .reviews-slider-wrapper {
+        max-width: 850px;
+    }
+
+    .review-card {
+        flex-basis: calc(50% - 10px);
+    }
+
+    .review-text {
+        min-height: 125px;
+    }
+
+    .add-review-section {
+        margin-top: 75px;
+        padding: 40px;
+    }
+
+    .add-review-section h2 {
+        font-size: 34px;
+    }
+
+    .review-form input,
+    .review-form select,
+    .review-form textarea {
+        font-size: 14px;
+    }
+
+    .about-cta h2 {
+        font-size: 34px;
+    }
+
+}
+
+
+/* =====================================
+   Responsive With Desktop
+===================================== */
+
+@media (min-width: 1024px) {
+
+    .about-hero {
+        min-height: 450px;
+        padding: 70px var(--gutter);
+    }
+
+    .about-hero-content h1 {
+        font-size: 48px;
+    }
+
+    .story-section {
+        gap: 55px;
+        padding: 85px var(--gutter);
+    }
+
+    .story-image img {
+        height: 420px;
+    }
+
+    .story-content h2 {
+        font-size: 36px;
+    }
+
+    .video-section,
+    .why-section,
+    .reviews-section {
+        padding: 80px var(--gutter);
+    }
+
+    .mission-section {
+        padding: 85px var(--gutter);
+    }
+
+    .mission-card {
+        gap: 40px;
+    }
+
+    .mission-content h2 {
+        font-size: 36px;
+    }
+
+    .features-container {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+    }
+
+    .about-cta {
+        padding: 75px var(--gutter);
+    }
+
+    .about-cta h2 {
+        font-size: 36px;
+    }
+
+}
+
+/* ----- Initial letter for reviews added by visitors ----- */
+
+.reviewer-info .reviewer-initial {
+    flex-shrink: 0;
+    width: 50px;
+    height: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    background: var(--warm-ivory);
+    color: var(--deep-plum);
+    font-size: 18px;
+    font-weight: 600;
+}
+
+.review-card {
+    overflow-wrap: anywhere;
+}
+
+
+/* ----- Photo preview in the review form ----- */
+
+.review-form input[type="file"] {
+    background: var(--warm-ivory);
+    font-size: 13px;
+}
+
+.photo-preview {
+    display: block;
+    width: 64px;
+    height: 64px;
+    margin-top: 10px;
+    border-radius: 50%;
+    object-fit: cover;
+}

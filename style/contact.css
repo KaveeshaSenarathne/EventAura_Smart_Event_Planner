@@ -1,0 +1,339 @@
+/* ----- Hero Section ----- */
+
+.contact-hero {
+    min-height: 350px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 50px var(--gutter);
+
+    background:
+        linear-gradient(
+            var(--overlay),
+            var(--overlay)
+        ),
+        url("https://images.pexels.com/photos/169192/pexels-photo-169192.jpeg");
+
+    background-size: cover;
+    background-position: center;
+}
+
+.contact-hero-content {
+    max-width: 750px;
+}
+
+.contact-hero-content span {
+    color: var(--accent-on-dark);
+    font-size: 13px;
+    letter-spacing: 3px;
+    font-weight: 600;
+}
+
+.contact-hero-content h1 {
+    color: var(--white);
+    font-family: var(--font-heading);
+    font-size: 34px;
+    margin: 20px 0;
+}
+
+.contact-hero-content p {
+    color: var(--text-on-dark);
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+
+/* ----- Contact Section ----- */
+
+.contact-section {
+    padding: var(--section-space) var(--gutter);
+    background: var(--warm-ivory);
+}
+
+.contact-heading {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.contact-heading span {
+    color: var(--rose-gold);
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 3px;
+}
+
+.contact-heading h2 {
+    color: var(--deep-plum);
+    font-family: var(--font-heading);
+    font-size: 27px;
+    margin: 12px 0;
+}
+
+.contact-heading p {
+    color: var(--charcoal);
+    line-height: 1.7;
+    font-size: 14px;
+}
+
+.contact-container {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 40px;
+    align-items: start;
+}
+
+
+/* ----- Contact Information ----- */
+
+.contact-info {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 20px;
+}
+
+.info-card {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 18px;
+    background: var(--blush-pink);
+    border-radius: 12px;
+    transition: 0.3s;
+}
+
+.info-card > div:last-child {
+    min-width: 0;
+    overflow-wrap: anywhere; /* long email never overflows */
+}
+
+.info-card:hover {
+    transform: translateY(-5px);
+    background: var(--soft-lavender);
+}
+
+.info-icon {
+    min-width: 45px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.info-icon img {
+    width: 50px;
+    height: 50px;
+    object-fit: contain;
+}
+
+.info-card h3 {
+    color: var(--deep-plum);
+    margin-bottom: 8px;
+    font-size: 18px;
+}
+
+.info-card p {
+    color: var(--charcoal);
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+
+/* ----- Contact Form ----- */
+
+.contact-form-container {
+    background: var(--blush-pink);
+    padding: 22px;
+    border-radius: 15px;
+    box-shadow: var(--shadow-soft);
+}
+
+.contact-form-container h2 {
+    color: var(--deep-plum);
+    font-family: var(--font-heading);
+    font-size: 27px;
+    margin-bottom: 10px;
+}
+
+.contact-form-container > p {
+    color: var(--charcoal);
+    margin-bottom: 25px;
+    line-height: 1.6;
+    font-size: 14px;
+}
+
+.form-row {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    color: var(--deep-plum);
+    font-weight: 500;
+    margin-bottom: 8px;
+    font-size: 13px;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    padding: 13px 15px;
+    border: 1px solid var(--border);
+    border-radius: 7px;
+    font-family: var(--font-body);
+    font-size: 16px; /* prevents zoom-on-focus on phones */
+    color: var(--charcoal);
+    background: var(--warm-ivory);
+    outline: none;
+    transition: 0.3s;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    border-color: var(--rose-gold);
+    box-shadow: 0 0 5px rgba(183, 110, 121, 0.2);
+}
+
+.form-group textarea {
+    resize: vertical;
+}
+
+.submit-btn {
+    width: 100%;
+    padding: 14px;
+    border: none;
+    border-radius: 7px;
+    background: var(--rose-gold);
+    color: var(--white);
+    font-family: var(--font-body);
+    font-size: 15px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.submit-btn:hover {
+    background: var(--plum-surface);
+}
+
+.form-message {
+    margin-top: 15px;
+    font-size: 14px;
+    text-align: center;
+}
+
+
+/* ----- Map Section ----- */
+
+.map-section {
+    padding: var(--section-space) var(--gutter);
+    background: var(--soft-lavender);
+}
+
+.map-container {
+    overflow: hidden;
+    border-radius: 12px;
+    box-shadow: var(--shadow-soft);
+}
+
+.map-container iframe {
+    display: block;
+    width: 100%;
+    height: 280px;
+    border: 0;
+}
+
+
+/* =====================================
+   Responsive With Tablet
+===================================== */
+
+@media (min-width: 600px) {
+
+    .contact-hero {
+        min-height: 380px;
+        padding: 60px var(--gutter);
+    }
+
+    .contact-hero-content h1 {
+        font-size: 42px;
+    }
+
+    .contact-heading h2 {
+        font-size: 34px;
+    }
+
+    .contact-info {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .contact-form-container {
+        padding: 35px;
+    }
+
+    .form-row {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 20px;
+    }
+
+    .form-group input,
+    .form-group select,
+    .form-group textarea {
+        font-size: 14px;
+    }
+
+    .map-container iframe {
+        height: 320px;
+    }
+
+}
+
+
+/* =====================================
+   Responsive With Desktop
+===================================== */
+
+@media (min-width: 1024px) {
+
+    .contact-hero {
+        min-height: 400px;
+        padding: 70px var(--gutter);
+    }
+
+    .contact-hero-content h1 {
+        font-size: 48px;
+    }
+
+    .contact-section {
+        padding: 80px var(--gutter);
+    }
+
+    .contact-container {
+        grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr);
+    }
+
+    .contact-info {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .info-card {
+        gap: 20px;
+        padding: 25px;
+    }
+
+    .map-section {
+        padding: 70px var(--gutter);
+    }
+
+    .map-container iframe {
+        height: 350px;
+    }
+
+}

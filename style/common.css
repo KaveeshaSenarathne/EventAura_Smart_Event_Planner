@@ -1,0 +1,729 @@
+/* ==========================================================
+   this file includes common styles used across the site, including:
+   Fonts, colours, reset, header/navigation, buttons,
+   shared headings, footer, dark mode and form messages.
+
+========================================================== */
+
+/* Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap');
+
+@view-transition {
+    navigation: auto;
+}
+
+/* ----- Variables -----
+
+   EventAura colour roles
+   Deep Plum      #59436F  headings, navigation, footer headings
+   Rose Gold      #B76E79  buttons, links, highlights, labels
+   Warm Ivory     #FFFCF8  main page background, form fields
+   Soft Lavender  #F0EAF7  alternate section backgrounds
+   Blush Pink     #F7E8EB  cards and decorative elements
+   Charcoal       #37313B  body text
+*/
+
+:root {
+    /* Colours */
+    --deep-plum: #59436F;
+    --rose-gold: #B76E79;
+    --warm-ivory: #FFFCF8;
+    --soft-lavender: #F0EAF7;
+    --blush-pink: #F7E8EB;
+    --charcoal: #37313B;
+    --white: #FFFFFF;
+
+    --plum-surface: #59436F;                  
+    --text-on-dark: #FFFCF8;                  
+    --accent-on-dark: #F7E8EB;
+
+    --text-muted: #6E6673;                   
+    --border: #DCCFE4;                        
+    --overlay: rgba(55, 39, 68, 0.65);        
+    --shadow-soft: 0 5px 20px rgba(89, 67, 111, 0.08);
+    --shadow-hover: 0 10px 25px rgba(89, 67, 111, 0.15);
+
+    /* Fonts */
+    --font-heading: 'Playfair Display', serif;
+    --font-body: 'Poppins', sans-serif;
+
+    /* Section spacing */
+    --gutter: 6%;
+    --section-space: 55px;
+}
+
+
+/* ----- General Styling ----- */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 165px;
+}
+
+body {
+    font-family: var(--font-body);
+    color: var(--charcoal);
+    background-color: var(--warm-ivory);
+    line-height: 1.7;
+}
+
+button,
+input,
+select,
+textarea {
+    font-family: var(--font-body);
+}
+
+h1, h2, h3 {
+    font-family: var(--font-heading);
+    font-weight: 500;
+}
+
+/* Responsive images and multimedia */
+img,
+iframe,
+video {
+    max-width: 100%;
+}
+
+[hidden] {
+    display: none !important;
+}
+
+:focus-visible {
+    outline: 3px solid var(--rose-gold);
+    outline-offset: 2px;
+}
+
+
+/* ----- Header ----- */
+
+header {
+    background-color: var(--warm-ivory);
+    box-shadow: 0 2px 15px rgba(89, 67, 111, 0.08);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+
+/* ----- Navigation ----- */
+
+.navbar {
+    max-width: 1200px;
+    margin: auto;
+    padding: 8px 10px 10px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 4px;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+}
+
+.logo img {
+    width: 150px;
+    height: 100px;
+    object-fit: contain;
+}
+
+.navbar .logo img {
+    width: 120px;
+    height: 60px;
+}
+
+.nav-links {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    list-style: none;
+    gap: 2px 4px;
+}
+
+.nav-links li {
+    display: flex;
+    align-items: center;
+}
+
+.nav-links a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 36px; 
+    padding: 4px 5px;
+    text-decoration: none;
+    color: var(--deep-plum);
+    font-size: 12px;
+    transition: color 0.3s ease;
+}
+
+.nav-links a:not(.nav-icon-link) {
+    border-top: 2px solid transparent;
+    border-bottom: 2px solid transparent;
+}
+
+.nav-links a:hover {
+    color: var(--rose-gold);
+}
+
+.nav-links a.active:not(.nav-icon-link) {
+    color: var(--rose-gold);
+    border-bottom-color: var(--rose-gold);
+}
+
+/* Profile icon */
+.nav-links a.nav-icon-link {
+    justify-content: center;
+    width: 36px;
+    height: 36px;
+    padding: 0;
+}
+
+.nav-icon-link img {
+    width: 24px;
+    height: 24px;
+    object-fit: contain;
+    transition: 0.3s ease;
+}
+
+.nav-icon-link.active img {
+    opacity: 0.6;
+    transform: scale(1.1);
+}
+
+/* Theme switcher button (Light / Dark mode) */
+.theme-toggle {
+    flex-shrink: 0;
+    width: 36px;
+    height: 36px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid var(--border);
+    border-radius: 50%;
+    background: var(--soft-lavender);
+    cursor: pointer;
+}
+
+.theme-toggle:hover {
+    border-color: var(--rose-gold);
+}
+
+.theme-toggle img {
+    display: block;
+    width: 22px;
+    height: 22px;
+}
+
+
+/* ----- Primary Button (used on Home and Blog) ----- */
+
+.primary-btn {
+    display: inline-block;
+    background-color: var(--rose-gold);
+    color: var(--white);
+    text-decoration: none;
+    padding: 11px 22px;
+    border-radius: 4px;
+    transition: all 0.3s ease;
+    white-space: nowrap;
+}
+
+.primary-btn:hover {
+    background-color: var(--plum-surface);
+    transform: translateY(-2px);
+}
+
+
+/* ----- Labels ----- */
+
+.hero-subtitle,
+.section-subtitle {
+    color: var(--rose-gold);
+    font-weight: 600;
+    letter-spacing: 3px;
+    font-size: 13px;
+    margin-bottom: 15px;
+}
+
+/* Section Label (About, Packages, Booking) */
+.section-label {
+    color: var(--rose-gold);
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 3px;
+}
+
+
+/* ----- Section Heading ----- */
+
+.section-heading {
+    max-width: 700px;
+    margin: 0 auto 40px;
+    text-align: center;
+}
+
+.section-heading h2 {
+    color: var(--deep-plum);
+    font-family: var(--font-heading);
+    font-size: 27px;
+    margin: 15px 0;
+}
+
+.section-heading p {
+    color: var(--charcoal);
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+
+/* ----- Form messages ----- */
+
+.field-error {
+    display: block;
+    margin-top: 6px;
+    color: #A32035;
+    font-size: 12px;
+    line-height: 1.5;
+}
+
+.field-error:empty {
+    display: none;
+}
+
+[aria-invalid="true"] {
+    outline: 2px solid #A32035;
+    outline-offset: 1px;
+}
+
+.is-error {
+    color: #A32035;
+}
+
+.is-success {
+    color: #1F6B45;
+}
+
+.form-status {
+    margin: 12px 0;
+    text-align: center;
+    font-size: 13px;
+}
+
+.form-status:empty {
+    margin: 0;
+}
+
+
+/* =====================================
+   FOOTER
+===================================== */
+
+.site-footer {
+    background: var(--warm-ivory);
+    color: var(--charcoal);
+    padding: 45px var(--gutter) 0;
+}
+
+.footer-container {
+    max-width: 1250px;
+    margin: auto;
+
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 35px 20px;
+
+    padding-bottom: 45px;
+}
+
+
+/* Brand */
+
+.footer-brand p {
+    max-width: 270px;
+    color: var(--text-muted);
+    font-size: 13px;
+    line-height: 1.9;
+}
+
+
+/* Footer Columns */
+
+.footer-column h3 {
+    font-family: var(--font-heading);
+    font-size: 18px;
+    color: var(--deep-plum);
+    margin-bottom: 23px;
+}
+
+.footer-column ul {
+    list-style: none;
+}
+
+.footer-column li {
+    margin-bottom: 14px;
+}
+
+.footer-column li a {
+    color: var(--text-muted);
+    text-decoration: none;
+    font-size: 13px;
+    transition: 0.3s ease;
+}
+
+.footer-column li a:hover {
+    color: var(--rose-gold);
+    padding-left: 4px;
+}
+
+
+/* Social Media */
+
+.footer-connect p {
+    color: var(--text-muted);
+    font-size: 13px;
+}
+
+.footer-socials {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding-top: 20px;
+}
+
+.footer-socials a {
+    width: 46px;
+    height: 46px;
+    background-color: var(--soft-lavender);
+    border-radius: 50%;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    transition: 0.3s ease;
+}
+
+.footer-socials img {
+    width: 20px;
+    height: 20px;
+    object-fit: contain;
+}
+
+.footer-socials a:hover {
+    background-color: var(--blush-pink);
+    transform: translateY(-4px);
+}
+
+
+/* Footer Bottom */
+
+.footer-bottom {
+    max-width: 1250px;
+    min-height: 75px;
+    margin: auto;
+
+    border-top: 1px solid var(--border);
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+
+    text-align: center;
+    padding: 25px 0;
+}
+
+.footer-bottom p {
+    color: var(--text-muted);
+    font-size: 12px;
+}
+
+.footer-bottom .footer-credit {
+    display: none;
+}
+
+
+/* Back To Top */
+
+.back-to-top {
+    width: 43px;
+    height: 43px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: var(--rose-gold);
+    color: var(--white);
+
+    border-radius: 50%;
+    text-decoration: none;
+    font-size: 23px;
+
+    transition: 0.3s ease;
+}
+
+.back-to-top:hover {
+    background: var(--plum-surface);
+    transform: translateY(-4px);
+}
+
+
+/* =====================================
+   DARK MODE (theme switcher)
+===================================== */
+
+[data-theme="dark"] {
+    color-scheme: dark;
+    --deep-plum: #DCCBF2;
+    --warm-ivory: #1C1722;
+    --soft-lavender: #251F30;
+    --blush-pink: #322A40;
+    --charcoal: #ECE6F2;
+    --text-muted: #C2B8CC;
+    --border: #54486A;
+    --plum-surface: #44335C;
+    --shadow-soft: 0 5px 20px rgba(0, 0, 0, 0.3);
+    --shadow-hover: 0 10px 25px rgba(0, 0, 0, 0.45);
+}
+
+/* Light backing so dark icons stay visible */
+[data-theme="dark"] .footer-socials img,
+[data-theme="dark"] .info-icon img {
+    background: #F7E8EB;
+    border-radius: 8px;
+    padding: 2px;
+}
+
+[data-theme="dark"] .field-error,
+[data-theme="dark"] .is-error {
+    color: #FF9AA8;
+}
+
+[data-theme="dark"] [aria-invalid="true"] {
+    outline-color: #FF9AA8;
+}
+
+[data-theme="dark"] .is-success {
+    color: #8FE0B4;
+}
+
+
+/* ----- Very narrow phones: menu uses three rows ----- */
+
+@media (max-width: 340px) {
+
+    html {
+        scroll-padding-top: 200px;
+    }
+
+}
+
+
+/* =====================================
+   Responsive With Mobile
+===================================== */
+
+@media (min-width: 381px) {
+
+    .nav-links a {
+        padding: 4px 8px;
+        font-size: 13px;
+    }
+
+    .footer-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .footer-brand,
+    .footer-connect {
+        grid-column: 1 / -1;
+    }
+
+}
+
+
+/* =====================================
+   Responsive With Tablet
+===================================== */
+
+@media (min-width: 600px) {
+
+    :root {
+        --section-space: 65px;
+    }
+
+    html {
+        scroll-padding-top: 200px;
+    }
+
+    .navbar {
+        padding: 12px 20px 14px;
+        gap: 8px;
+    }
+
+    .navbar .logo img {
+        width: 140px;
+        height: 80px;
+    }
+
+    /* Small enough for the whole menu, theme button included, to fit one row */
+    .nav-links {
+        gap: 2px;
+    }
+
+    .nav-links a {
+        font-size: 13.5px;
+        padding: 4px 6px;
+    }
+
+    .section-heading h2 {
+        font-size: 34px;
+    }
+
+    .site-footer {
+        padding-top: 55px;
+    }
+
+    .footer-container {
+        gap: 40px;
+        padding-bottom: 55px;
+    }
+
+    .footer-brand,
+    .footer-connect {
+        grid-column: auto;
+    }
+
+    .footer-bottom {
+        flex-direction: row;
+        text-align: left;
+        padding: 15px 0;
+    }
+
+    .footer-bottom .footer-credit {
+        display: block;
+    }
+
+}
+
+
+/* ----- Wider tablets: menu fits on one row ----- */
+
+@media (min-width: 768px) {
+
+    html {
+        scroll-padding-top: 160px;
+    }
+
+}
+
+
+/* =====================================
+   Responsive With Desktop
+===================================== */
+
+@media (min-width: 1024px) {
+
+    :root {
+        --gutter: 10%;
+    }
+
+    html {
+        scroll-padding-top: 140px;
+    }
+
+    .navbar {
+        flex-direction: row;
+        justify-content: space-between;
+        padding: 18px 30px;
+        gap: 20px;
+    }
+
+    .navbar .logo img {
+        width: 150px;
+        height: 100px;
+    }
+
+    .nav-links {
+        flex-wrap: nowrap;
+        gap: 22px;
+    }
+
+    .nav-links a {
+        display: inline;
+        min-height: 0;
+        padding: 0;
+        font-size: 17px;
+    }
+
+    .nav-links a.nav-icon-link {
+        display: inline-flex;
+    }
+
+    .site-footer {
+        padding: 65px 8% 0;
+    }
+
+    .footer-container {
+        grid-template-columns: 1.5fr 1fr 1fr 1.2fr;
+        gap: 45px;
+    }
+
+}
+
+
+/* ----- Smaller laptops: keeps the one-row menu from overflowing ----- */
+
+@media (min-width: 1024px) and (max-width: 1199px) {
+
+    .navbar {
+        padding: 18px 16px;
+        gap: 12px;
+    }
+
+    .navbar .logo img {
+        width: 120px;
+        height: 80px;
+    }
+
+    .nav-links {
+        gap: 13px;
+    }
+
+    .nav-links a {
+        font-size: 15px;
+    }
+
+}
+
+
+/* =====================================
+   Responsive With Mobile
+===================================== */
+
+@media (max-width: 1023px) and (max-height: 500px) {
+
+    html {
+        scroll-padding-top: 0;
+    }
+
+    header {
+        position: static;
+    }
+
+}

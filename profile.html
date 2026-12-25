@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <!-- Cross-Site Scripting (XSS) Protection -->
+    <meta http-equiv="Content-Security-Policy"
+          content="default-src 'self'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: blob: https://images.pexels.com; frame-src https://www.youtube.com https://www.google.com https://maps.google.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>My Dashboard | EventAura Smart Event Planner</title>
+
+    <meta name="keywords" content="EventAura, Event Planner, Smart Event Planner,
+    Event Management, Event Booking, Wedding Planning, Birthday Parties,
+    Corporate Events, Event Packages">
+
+    <meta name="description" content="EventAura is a smart event planning
+    application that helps customers explore event packages, book events,
+    calculate budgets, and manage their special occasions.">
+
+   <link rel="icon" type="image/png" href="./images/icons/favicon.png?v=2">
+
+    <script src="script/theme.js"></script>
+    <link rel="stylesheet" href="style/common.css">
+    <link rel="stylesheet" href="style/profile.css">
+
+</head>
+
+<body id="top">
+    <!-- Header & Navigation -->
+    <header>
+
+        <nav class="navbar">
+
+            <a href="index.html" class="logo">
+                <img src="images/icons/logo.png" alt="EventAura Logo">
+            </a>
+
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html" id="about-link">About Us</a></li>
+                <li><a href="about.html#reviews" id="testimonials-link">Testimonials</a></li>
+                <li><a href="packages.html">Event Packages</a></li>
+                <li><a href="booking.html">Booking</a></li>
+                <li><a href="blog.html">Blog</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
+                <li>
+                    <a href="profile.html" class="nav-icon-link" aria-label="Profile">
+                        <img src="images/icons/profile.png" alt="Profile">
+                    </a>
+                </li>
+                <li>
+                    <button type="button" id="themeToggle" class="theme-toggle"
+                            aria-label="Switch to dark mode"><img src="images/icons/moon.svg" id="themeIcon" alt="" width="22" height="22"></button>
+                </li>
+            </ul>
+        </nav>
+
+    </header>
+
+    <!-- Profile Hero -->
+    <section class="profile-hero">
+
+        <div>
+            <span>MY ACCOUNT</span>
+            <h1>Welcome to Your Profile</h1>
+
+            <p>
+                Manage your personal details and keep track
+                of your special event bookings.
+            </p>
+        </div>
+
+    </section>
+
+
+    <!-- Profile Section -->
+    <section class="profile-section">
+
+        <div class="profile-container">
+
+            <!-- Profile Sidebar -->
+            <aside class="profile-sidebar">
+
+                <div class="profile-avatar" id="avatarFrame">
+                    <img src="images/icons/user.png" id="avatarImage" alt="Your profile photo">
+                </div>
+
+                <input type="file" id="avatarInput" accept="image/png,image/jpeg,image/webp" hidden>
+
+                <div class="avatar-actions">
+                    <button type="button" class="avatar-btn" id="avatarUpload">Upload Photo</button>
+                    <button type="button" class="avatar-btn" id="avatarRemove" hidden>Remove</button>
+                </div>
+
+                <p class="form-status" id="avatarMessage" role="status"></p>
+
+                <h2 id="sidebarName">Customer Name</h2>
+                <p id="sidebarEmail">customer@email.com</p>
+
+                <div class="profile-menu">
+
+                    <a href="#personal-info" class="active">
+                        Personal Information
+                    </a>
+
+                    <a href="#my-bookings">
+                        My Bookings
+                    </a>
+
+                    <button type="button" id="logoutBtn">
+                        Log Out
+                    </button>
+
+                </div>
+
+            </aside>
+
+
+            <!-- Profile Content -->
+            <div class="profile-content">
+
+                <!-- Dashboard Summary -->
+                <div class="dashboard-stats">
+                    <div class="stat-card"><span>Total Bookings</span><strong id="statBookings">0</strong></div>
+                    <div class="stat-card"><span>Upcoming Events</span><strong id="statUpcoming">0</strong></div>
+                    <div class="stat-card"><span>Upcoming Estimate</span><strong id="statValue">Rs. 0</strong></div>
+                    <div class="stat-card"><span>Next Event</span><strong id="statNext">None yet</strong></div>
+                </div>
+
+                <!-- Personal Information -->
+                <div class="profile-card" id="personal-info">
+
+                    <div class="card-heading">
+                        <h2>Personal Information</h2>
+                        <p>Update your personal details below.</p>
+                    </div>
+
+                    <form id="profileForm">
+
+                        <div class="form-row">
+
+                            <div class="form-group">
+                                <label for="fullName">Full Name</label>
+
+                                <input type="text"
+                                       id="fullName"
+                                       maxlength="60"
+                                       placeholder="Enter your full name"
+                                       required>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="email">Email Address</label>
+
+                                <input type="email"
+                                       id="email"
+                                       maxlength="254"
+                                       placeholder="Enter your email"
+                                       required>
+                            </div>
+
+                        </div>
+
+
+                        <div class="form-row">
+
+                            <div class="form-group">
+                                <label for="phone">Phone Number</label>
+
+                                <input type="tel"
+                                       id="phone"
+                                       maxlength="20"
+                                       placeholder="Enter your phone number"
+                                       required>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="location">Location</label>
+
+                                <input type="text"
+                                       id="location"
+                                       maxlength="100"
+                                       placeholder="Enter your location">
+                            </div>
+
+                        </div>
+
+                        <button type="submit" class="profile-btn">
+                            Save Changes
+                        </button>
+
+                        <p id="profileMessage" class="form-message"
+                           aria-live="polite"></p>
+
+                    </form>
+
+                </div>
+
+
+                <!-- My Bookings -->
+                <div class="profile-card" id="my-bookings">
+
+                    <div class="card-heading">
+                        <h2>My Bookings</h2>
+
+                        <p>
+                            View the events you have booked with us.
+                        </p>
+                    </div>
+
+                    <div id="bookingList" class="booking-list">
+
+                        <!-- Booking details are loaded using JavaScript -->
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+    <!-- Footer -->
+    <footer class="site-footer">
+
+        <div class="footer-container">
+
+            <!-- Brand -->
+            <div class="footer-brand">
+
+                <a href="index.html" class="logo">
+                    <img src="images/icons/logo.png" alt="EventAura Logo">
+                </a>
+
+                <p>
+                    Bringing your celebrations to life with creativity,
+                    elegance and unforgettable experiences.
+                </p>
+
+            </div>
+
+
+            <!-- Explore -->
+            <div class="footer-column">
+
+                <h3>Explore</h3>
+
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="packages.html">Event Packages</a></li>
+                    <li><a href="blog.html">Our Blog</a></li>
+                </ul>
+
+            </div>
+
+
+            <!-- Quick Links -->
+            <div class="footer-column">
+
+                <h3>Quick Links</h3>
+
+                <ul>
+                    <li><a href="booking.html">Book an Event</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                    <li><a href="profile.html">My Profile</a></li>
+                </ul>
+
+            </div>
+
+
+            <!-- Social Media -->
+            <div class="footer-column footer-connect">
+
+                <h3>Follow Us</h3>
+
+                <p>Stay connected with EventAura.</p>
+
+                <div class="footer-socials">
+
+                    <!-- Instagram -->
+                    <a href="https://www.instagram.com/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="Instagram">
+
+                        <img src="images/icons/instagram.png" alt="">
+
+                    </a>
+
+                    <!-- Facebook -->
+                    <a href="https://www.facebook.com/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="Facebook">
+
+                        <img src="images/icons/facebook.png" alt="">
+
+                    </a>
+
+                    <!-- TikTok -->
+                    <a href="https://www.tiktok.com/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="TikTok">
+
+                        <img src="images/icons/tiktok.png" alt="">
+
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- Footer Bottom -->
+        <div class="footer-bottom">
+
+            <p>
+                &copy; 2026 EventAura. All Rights Reserved.
+            </p>
+
+            <p class="footer-credit">
+                Designed with care for your special moments.
+            </p>
+
+            <a href="#top" class="back-to-top"
+            aria-label="Back to top">
+                &uarr;
+            </a>
+
+        </div>
+
+    </footer>
+
+    <script src="script/navigation.js"></script>
+    <script src="script/data.js"></script>
+    <script src="script/utils.js"></script>
+    <script src="script/profile.js"></script>
+</body>
+</html>

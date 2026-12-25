@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <!-- Cross-Site Scripting (XSS) Protection -->
+    <meta http-equiv="Content-Security-Policy"
+          content="default-src 'self'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://images.pexels.com; frame-src https://www.youtube.com https://www.google.com https://maps.google.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Home | EventAura Smart Event Planner</title>
+
+    <meta name="keywords" content="EventAura, Event Planner, Smart Event Planner,
+    Event Management, Event Booking, Wedding Planning, Birthday Parties,
+    Corporate Events, Event Packages">
+
+    <meta name="description" content="EventAura is a smart event planning
+    application that helps customers explore event packages, book events,
+    calculate budgets, and manage their special occasions.">
+
+   <link rel="icon" type="image/png" href="./images/icons/favicon.png?v=2">
+
+    <script src="script/theme.js"></script>
+    <link rel="stylesheet" href="style/common.css">
+    <link rel="stylesheet" href="style/home.css">
+
+</head>
+
+<body id="top">
+
+    <!-- Header & Navigation -->
+    <header>
+
+        <nav class="navbar">
+
+            <a href="index.html" class="logo">
+                <img src="images/icons/logo.png" alt="EventAura Logo">
+            </a>
+
+            <ul class="nav-links">
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="about.html" id="about-link">About Us</a></li>
+                <li><a href="about.html#reviews" id="testimonials-link">Testimonials</a></li>
+                <li><a href="packages.html">Event Packages</a></li>
+                <li><a href="booking.html">Booking</a></li>
+                <li><a href="blog.html">Blog</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
+                <li>
+                    <a href="profile.html" class="nav-icon-link" aria-label="Profile">
+                        <img src="images/icons/profile.png" alt="Profile">
+                    </a>
+                </li>
+                <li>
+                    <button type="button" id="themeToggle" class="theme-toggle"
+                            aria-label="Switch to dark mode"><img src="images/icons/moon.svg" id="themeIcon" alt="" width="22" height="22"></button>
+                </li>
+            </ul>
+        </nav>
+
+    </header>
+
+
+    <!-- Main Content -->
+    <main>
+
+        <!-- Hero Section -->
+        <section class="hero">
+
+            <div class="hero-content">
+
+                <p class="hero-subtitle">
+                    WHERE BEAUTIFUL MOMENTS BEGIN
+                </p>
+
+                <h1>
+                    Every Celebration
+                    <span>Deserves Something Special.</span>
+                </h1>
+
+                <p class="hero-description">
+                    Turn your special moments into unforgettable memories.
+                    Explore our event packages, plan your budget, and
+                    create your perfect celebration with EventAura.
+                </p>
+
+                <div class="hero-buttons">
+
+                    <a href="packages.html" class="primary-btn">
+                        Explore Packages
+                    </a>
+
+                    <a href="booking.html" class="secondary-btn">
+                        Book Your Event
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- Introduction Section -->
+        <section class="intro">
+
+            <p class="section-subtitle">
+                MAKE EVERY MOMENT COUNT
+            </p>
+
+            <h2>
+                Planning Made Simple,
+                Celebrations Made Beautiful
+            </h2>
+
+            <p>
+                Whether it is a wedding, birthday party, or corporate event,
+                EventAura makes event planning easier. Discover packages,
+                manage your bookings, and estimate your event budget
+                all in one place.
+            </p>
+
+        </section>
+
+
+        <!-- Services Section -->
+
+        <section class="services" id="services">
+
+            <div class="section-heading">
+                <p class="section-subtitle">WHAT WE OFFER</p>
+                <h2>Explore Our Event Services</h2>
+                <p>We make every celebration special and unforgettable.</p>
+            </div>
+
+            <div class="service-container">
+
+                <!-- Wedding Planning -->
+                <div class="service-card">
+                    <img src="https://images.pexels.com/photos/4072695/pexels-photo-4072695.jpeg"
+                        alt="Elegant wedding decoration"
+                        class="service-image">
+
+                    <h3>Wedding Planning</h3>
+                    <p>Beautifully planned weddings with elegant decorations and unforgettable moments.</p>
+                </div>
+
+                <!-- Birthday Parties -->
+                <div class="service-card">
+                    <img src="https://images.pexels.com/photos/15419197/pexels-photo-15419197.jpeg"
+                        alt="Beautiful birthday party decoration"
+                        class="service-image">
+
+                    <h3>Birthday Parties</h3>
+                    <p>Creative birthday celebrations designed to make your special day memorable.</p>
+                </div>
+
+                <!-- Corporate Events -->
+                <div class="service-card">
+                    <img src="https://images.pexels.com/photos/14636319/pexels-photo-14636319.jpeg"
+                        alt="Professional corporate event setup"
+                        class="service-image">
+
+                    <h3>Corporate Events</h3>
+                    <p>Professional event management for conferences, meetings, and business gatherings.</p>
+                </div>
+
+                <!-- Family & Friends Gatherings -->
+                <div class="service-card">
+                    <img src="https://images.pexels.com/photos/5638748/pexels-photo-5638748.jpeg"
+                        alt="Beautiful family and friends gathering"
+                        class="service-image">
+
+                    <h3>Family & Friends Gatherings</h3>
+                    <p>Memorable get-togethers with beautiful arrangements for reunions, anniversaries, and special occasions.</p>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- Event Portfolio Image Slider -->
+        <section class="portfolio" id="portfolio">
+
+            <div class="section-heading">
+                <p class="section-subtitle">OUR PORTFOLIO</p>
+                <h2>Moments We Love to Create</h2>
+                <p>Browse a selection of event styles for inspiration.</p>
+            </div>
+
+            <div class="gallery" id="gallery" role="region"
+                 aria-roledescription="carousel" aria-label="Event portfolio">
+
+                <div class="gallery-viewport">
+
+                    <div class="gallery-track">
+
+                        <figure class="gallery-slide">
+                            <img src="https://images.pexels.com/photos/16935910/pexels-photo-16935910.jpeg" alt="Elegant wedding reception decoration">
+                            <figcaption>Wedding Reception</figcaption>
+                        </figure>
+
+                        <figure class="gallery-slide">
+                            <img src="https://images.pexels.com/photos/39629959/pexels-photo-39629959.jpeg" alt="Beautiful birthday party decoration">
+                            <figcaption>Birthday Celebration</figcaption>
+                        </figure>
+
+                        <figure class="gallery-slide">
+                            <img src="https://images.pexels.com/photos/35042249/pexels-photo-35042249.jpeg" alt="Professional corporate event setup">
+                            <figcaption>Corporate Event</figcaption>
+                        </figure>
+
+                        <figure class="gallery-slide">
+                            <img src="https://images.pexels.com/photos/31096134/pexels-photo-31096134.jpeg" alt="Elegant engagement party decoration">
+                            <figcaption>Engagement Party</figcaption>
+                        </figure>
+
+                        <figure class="gallery-slide">
+                            <img src="https://images.pexels.com/photos/13197852/pexels-photo-13197852.jpeg" alt="Beautiful family and friends gathering">
+                            <figcaption>Family Gathering</figcaption>
+                        </figure>
+
+                        <figure class="gallery-slide">
+                            <img src="https://images.pexels.com/photos/16935932/pexels-photo-16935932.jpeg" alt="Elegant floral event decorations">
+                            <figcaption>Floral Styling</figcaption>
+                        </figure>
+
+                    </div>
+
+                    <button type="button" class="gallery-arrow gallery-prev"
+                            id="galleryPrev" aria-label="Previous photo">&#10094;</button>
+
+                    <button type="button" class="gallery-arrow gallery-next"
+                            id="galleryNext" aria-label="Next photo">&#10095;</button>
+
+                </div>
+
+                <div class="gallery-dots"></div>
+
+                <button type="button" class="gallery-play" id="galleryPlay">
+                    Pause Slideshow
+                </button>
+
+            </div>
+
+        </section>
+
+        <!-- Call to Action -->
+        <section class="footer-cta">
+
+            <div class="footer-cta-content">
+
+                <p class="cta-label">LET'S CREATE SOMETHING BEAUTIFUL</p>
+
+                <h2>Ready to Plan Your Next Event?</h2>
+
+                <p>
+                    Let EventAura help you create moments worth remembering.
+                </p>
+
+                <a href="packages.html" class="cta-button">
+                    Start Planning
+                </a>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+
+    <!-- Footer -->
+    <footer class="site-footer">
+
+        <div class="footer-container">
+
+            <!-- Brand -->
+            <div class="footer-brand">
+
+                <a href="index.html" class="logo">
+                    <img src="images/icons/logo.png" alt="EventAura Logo">
+                </a>
+
+                <p>
+                    Bringing your celebrations to life with creativity,
+                    elegance and unforgettable experiences.
+                </p>
+
+            </div>
+
+
+            <!-- Explore -->
+            <div class="footer-column">
+
+                <h3>Explore</h3>
+
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="packages.html">Event Packages</a></li>
+                    <li><a href="blog.html">Our Blog</a></li>
+                </ul>
+
+            </div>
+
+
+            <!-- Quick Links -->
+            <div class="footer-column">
+
+                <h3>Quick Links</h3>
+
+                <ul>
+                    <li><a href="booking.html">Book an Event</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                    <li><a href="profile.html">My Profile</a></li>
+                </ul>
+
+            </div>
+
+
+            <!-- Social Media -->
+            <div class="footer-column footer-connect">
+
+                <h3>Follow Us</h3>
+
+                <p>Stay connected with EventAura.</p>
+
+                <div class="footer-socials">
+
+                    <!-- Instagram -->
+                    <a href="https://www.instagram.com/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="Instagram">
+
+                        <img src="images/icons/instagram.png" alt="">
+
+                    </a>
+
+                    <!-- Facebook -->
+                    <a href="https://www.facebook.com/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="Facebook">
+
+                        <img src="images/icons/facebook.png" alt="">
+
+                    </a>
+
+                    <!-- TikTok -->
+                    <a href="https://www.tiktok.com/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="TikTok">
+
+                        <img src="images/icons/tiktok.png" alt="">
+
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- Footer Bottom -->
+        <div class="footer-bottom">
+
+            <p>
+                &copy; 2026 EventAura. All Rights Reserved.
+            </p>
+
+            <p class="footer-credit">
+                Designed with care for your special moments.
+            </p>
+
+            <a href="#top" class="back-to-top"
+            aria-label="Back to top">
+                &uarr;
+            </a>
+
+        </div>
+
+    </footer>
+
+    <script src="script/navigation.js"></script>
+    <script src="script/gallery.js"></script>
+</body>
+</html>

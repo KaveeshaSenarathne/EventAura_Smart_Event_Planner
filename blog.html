@@ -1,0 +1,523 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <!-- Cross-Site Scripting (XSS) Protection -->
+    <meta http-equiv="Content-Security-Policy"
+          content="default-src 'self'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://images.pexels.com; frame-src https://www.youtube.com https://www.google.com https://maps.google.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Blog | EventAura Smart Event Planner</title>
+
+    <meta name="keywords" content="EventAura, Event Planner, Smart Event Planner,
+    Event Management, Event Booking, Wedding Planning, Birthday Parties,
+    Corporate Events, Event Packages">
+
+    <meta name="description" content="EventAura is a smart event planning
+    application that helps customers explore event packages, book events,
+    calculate budgets, and manage their special occasions.">
+
+   <link rel="icon" type="image/png" href="./images/icons/favicon.png?v=2">
+
+    <script src="script/theme.js"></script>
+    <link rel="stylesheet" href="style/common.css">
+    <link rel="stylesheet" href="style/blog.css">
+
+</head>
+
+<body id="top">
+    <!-- Header & Navigation -->
+    <header>
+
+        <nav class="navbar">
+
+            <a href="index.html" class="logo">
+                <img src="images/icons/logo.png" alt="EventAura Logo">
+            </a>
+
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html" id="about-link">About Us</a></li>
+                <li><a href="about.html#reviews" id="testimonials-link">Testimonials</a></li>
+                <li><a href="packages.html">Event Packages</a></li>
+                <li><a href="booking.html">Booking</a></li>
+                <li><a href="blog.html"  class="active">Blog</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
+                <li>
+                    <a href="profile.html" class="nav-icon-link" aria-label="Profile">
+                        <img src="images/icons/profile.png" alt="Profile">
+                    </a>
+                </li>
+                <li>
+                    <button type="button" id="themeToggle" class="theme-toggle"
+                            aria-label="Switch to dark mode"><img src="images/icons/moon.svg" id="themeIcon" alt="" width="22" height="22"></button>
+                </li>
+            </ul>
+        </nav>
+    </header>
+    <!-- ----- Blog Hero Section ----- -->
+
+    <section class="blog-hero">
+
+        <div class="blog-hero-content">
+
+            <p class="section-subtitle">OUR STORIES & INSPIRATION</p>
+
+            <h1>Ideas to Make Every Moment <span>Special</span></h1>
+
+            <p>
+                Discover creative event ideas, planning tips,
+                decoration inspiration, and everything you need
+                to create unforgettable celebrations.
+            </p>
+
+            <a href="#blog-posts" class="primary-btn">
+                Explore Our Blog
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- ----- Featured Article ----- -->
+
+    <section class="featured-blog">
+
+        <div class="featured-image">
+            <img src="https://images.pexels.com/photos/37265855/pexels-photo-37265855.jpeg"
+                 alt="Elegant wedding reception decoration">
+        </div>
+
+        <div class="featured-content">
+
+            <p class="blog-category">FEATURED ARTICLE</p>
+
+            <h2>How to Plan Your Dream Wedding</h2>
+
+            <p>
+                Planning a wedding can be exciting and challenging.
+                Discover simple tips to organize your special day,
+                choose the perfect theme, manage your budget,
+                and create beautiful memories.
+            </p>
+
+            <div class="blog-meta">
+                <span>Wedding Planning</span>
+                <span>5 min read</span>
+            </div>
+
+            <a href="https://www.hellomolly.com/blogs/moments/how-to-plan-your-dream-wedding"
+                class="read-more"
+                target="_blank"
+                rel="noopener noreferrer">
+                Read Article →
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- ----- Blog Posts Section ----- -->
+
+    <section class="blog-section" id="blog-posts">
+
+        <div class="section-heading">
+
+            <p class="section-subtitle">LATEST ARTICLES</p>
+
+            <h2>Explore Our Blog</h2>
+
+            <p>
+                Get inspired with our latest event planning
+                ideas and expert tips.
+            </p>
+
+        </div>
+
+
+        <div class="blog-container">
+
+            <!-- Blog Card 1 -->
+
+            <article class="blog-card">
+
+                <div class="blog-image">
+                    <img src="https://images.pexels.com/photos/38944211/pexels-photo-38944211.jpeg"
+                         alt="Proposal setup with a floral arch">
+                </div>
+
+                <div class="blog-content">
+
+                    <span class="blog-category">WEDDINGS</span>
+
+                    <h3>Beautiful Wedding Decoration Ideas</h3>
+
+                    <p>
+                        Explore elegant decoration ideas to make
+                        your wedding ceremony beautiful and memorable.
+                    </p>
+
+                    <div class="blog-meta">
+                        <span>6 min read</span>
+                    </div>
+
+                    <a href="https://paperlust.co/blog/wedding-reception-decoration-ideas/"
+                        class="read-more"
+                        target="_blank"
+                        rel="noopener noreferrer">
+                        Read Article →
+                    </a>
+
+                </div>
+
+            </article>
+
+
+            <!-- Blog Card 2 -->
+
+            <article class="blog-card">
+
+                <div class="blog-image">
+                    <img src="https://images.pexels.com/photos/19976279/pexels-photo-19976279.jpeg"
+                         alt="Colorful birthday party decoration">
+                </div>
+
+                <div class="blog-content">
+
+                    <span class="blog-category">BIRTHDAYS</span>
+
+                    <h3>Creative Birthday Party Themes</h3>
+
+                    <p>
+                        Find exciting birthday party themes,
+                        decoration ideas, and activities for
+                        unforgettable celebrations.
+                    </p>
+
+                    <div class="blog-meta">
+                        <span>4 min read</span>
+                    </div>
+
+                    <a href="https://guestreel.com/blog/birthday-party-themes"
+                        class="read-more"
+                        target="_blank"
+                        rel="noopener noreferrer">
+                        Read Article →
+                    </a>
+
+                </div>
+
+            </article>
+
+
+            <!-- Blog Card 3 -->
+
+            <article class="blog-card">
+
+                <div class="blog-image">
+                    <img src="https://images.pexels.com/photos/6949886/pexels-photo-6949886.jpeg"
+                         alt="Professional corporate event arrangement">
+                </div>
+
+                <div class="blog-content">
+
+                    <span class="blog-category">CORPORATE</span>
+
+                    <h3>Planning a Successful Corporate Event</h3>
+
+                    <p>
+                        Learn how to organize professional
+                        corporate events with effective planning
+                        and budget management.
+                    </p>
+
+                    <div class="blog-meta">
+                        <span>7 min read</span>
+                    </div>
+
+                    <a href="https://www.millertanner.com/how-to-plan-corporate-event/"
+                        class="read-more"
+                        target="_blank"
+                        rel="noopener noreferrer">
+                        Read Article →
+                    </a>
+
+                </div>
+
+            </article>
+
+
+            <!-- Blog Card 4 -->
+
+            <article class="blog-card">
+
+                <div class="blog-image">
+                    <img src="https://images.pexels.com/photos/4386366/pexels-photo-4386366.jpeg"
+                         alt="Event budget planning with calculator and notes">
+                </div>
+
+                <div class="blog-content">
+
+                    <span class="blog-category">EVENT TIPS</span>
+
+                    <h3>How to Plan an Event on a Budget</h3>
+
+                    <p>
+                        Discover practical ways to manage your
+                        event expenses without compromising
+                        on quality.
+                    </p>
+
+                    <div class="blog-meta">
+                        <span>5 min read</span>
+                    </div>
+
+                    <a href="https://www.eventsathyatt.com/blog/make-budget-plan-for-event"
+                        class="read-more"
+                        target="_blank"
+                        rel="noopener noreferrer">
+                        Read Article →
+                    </a>
+
+                </div>
+
+            </article>
+
+
+            <!-- Blog Card 5 -->
+
+            <article class="blog-card">
+
+                <div class="blog-image">
+                    <img src="https://images.pexels.com/photos/40272334/pexels-photo-40272334.jpeg"
+                         alt="Elegant floral event decorations">
+                </div>
+
+                <div class="blog-content">
+
+                    <span class="blog-category">DECORATION</span>
+
+                    <h3>Trending Floral Decoration Ideas</h3>
+
+                    <p>
+                        Add beauty and elegance to your event
+                        with creative floral arrangements
+                        and decoration styles.
+                    </p>
+
+                    <div class="blog-meta">
+                        <span>4 min read</span>
+                    </div>
+
+                    <a href="https://www.eddiezaratsian.com/blog-posts-floral-decor-ideas"
+                        class="read-more"
+                        target="_blank"
+                        rel="noopener noreferrer">
+                        Read Article →
+                    </a>
+
+                </div>
+
+            </article>
+
+
+            <!-- Blog Card 6 -->
+
+            <article class="blog-card">
+
+                <div class="blog-image">
+                    <img src="https://images.pexels.com/photos/32866183/pexels-photo-32866183.jpeg"
+                        alt="Elegant engagement party decoration">
+                </div>
+
+                <div class="blog-content">
+
+                    <span class="blog-category">CELEBRATIONS</span>
+
+                    <h3>How to Plan a Beautiful Engagement Party</h3>
+
+                    <p>
+                        Discover creative engagement party themes,
+                        romantic decorations, and helpful planning
+                        tips for your special celebration.
+                    </p>
+
+                    <div class="blog-meta">
+                        <span>5 min read</span>
+                    </div>
+
+                    <a href="https://www.eventsathyatt.com/blog/how-to-plan-an-engagement-party"
+                        class="read-more"
+                        target="_blank"
+                        rel="noopener noreferrer">
+                        Read Article →
+                    </a>
+
+                </div>
+
+            </article>
+
+        </div>
+
+    </section>
+
+
+    <!-- ----- Newsletter Section ----- -->
+
+    <section class="newsletter">
+
+        <div class="newsletter-content">
+
+            <p class="section-subtitle">STAY INSPIRED</p>
+
+            <h2>Get Event Inspiration in Your Inbox</h2>
+
+            <p>
+                Subscribe to receive the latest event ideas,
+                planning tips, and special updates.
+            </p>
+
+            <form class="newsletter-form">
+
+                <div class="field-wrap">
+                    <input type="email"
+                           id="newsletterEmail"
+                           aria-label="Email address"
+                           maxlength="254"
+                           placeholder="Enter your email address"
+                           required>
+                </div>
+
+                <button type="submit">Subscribe</button>
+
+            </form>
+
+            <p id="newsletterMessage" class="form-status" role="status"></p>
+
+        </div>
+
+    </section>
+    <!-- Footer -->
+    <footer class="site-footer">
+
+        <div class="footer-container">
+
+            <!-- Brand -->
+            <div class="footer-brand">
+
+                <a href="index.html" class="logo">
+                    <img src="images/icons/logo.png" alt="EventAura Logo">
+                </a>
+
+                <p>
+                    Bringing your celebrations to life with creativity,
+                    elegance and unforgettable experiences.
+                </p>
+
+            </div>
+
+
+            <!-- Explore -->
+            <div class="footer-column">
+
+                <h3>Explore</h3>
+
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="packages.html">Event Packages</a></li>
+                    <li><a href="blog.html">Our Blog</a></li>
+                </ul>
+
+            </div>
+
+
+            <!-- Quick Links -->
+            <div class="footer-column">
+
+                <h3>Quick Links</h3>
+
+                <ul>
+                    <li><a href="booking.html">Book an Event</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                    <li><a href="profile.html">My Profile</a></li>
+                </ul>
+
+            </div>
+
+
+            <!-- Social Media -->
+            <div class="footer-column footer-connect">
+
+                <h3>Follow Us</h3>
+
+                <p>Stay connected with EventAura.</p>
+
+                <div class="footer-socials">
+
+                    <!-- Instagram -->
+                    <a href="https://www.instagram.com/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="Instagram">
+
+                        <img src="images/icons/instagram.png" alt="">
+
+                    </a>
+
+                    <!-- Facebook -->
+                    <a href="https://www.facebook.com/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="Facebook">
+
+                        <img src="images/icons/facebook.png" alt="">
+
+                    </a>
+
+                    <!-- TikTok -->
+                    <a href="https://www.tiktok.com/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="TikTok">
+
+                        <img src="images/icons/tiktok.png" alt="">
+
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- Footer Bottom -->
+        <div class="footer-bottom">
+
+            <p>
+                &copy; 2026 EventAura. All Rights Reserved.
+            </p>
+
+            <p class="footer-credit">
+                Designed with care for your special moments.
+            </p>
+
+            <a href="#top" class="back-to-top"
+            aria-label="Back to top">
+                &uarr;
+            </a>
+
+        </div>
+
+    </footer>    
+
+    <script src="script/navigation.js"></script>
+    <script src="script/data.js"></script>
+    <script src="script/utils.js"></script>
+    <script src="script/forms.js"></script>
+</body>
+</html>

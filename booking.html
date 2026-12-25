@@ -1,0 +1,609 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <!-- Cross-Site Scripting (XSS) Protection -->
+    <meta http-equiv="Content-Security-Policy"
+          content="default-src 'self'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://images.pexels.com; frame-src https://www.youtube.com https://www.google.com https://maps.google.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Booking | EventAura Smart Event Planner</title>
+
+    <meta name="keywords" content="EventAura, Event Planner, Smart Event Planner,
+    Event Management, Event Booking, Wedding Planning, Birthday Parties,
+    Corporate Events, Event Packages">
+
+    <meta name="description" content="EventAura is a smart event planning
+    application that helps customers explore event packages, book events,
+    calculate budgets, and manage their special occasions.">
+
+   <link rel="icon" type="image/png" href="./images/icons/favicon.png?v=2">
+
+    <script src="script/theme.js"></script>
+    <link rel="stylesheet" href="style/common.css">
+    <link rel="stylesheet" href="style/booking.css">
+
+</head>
+
+<body id="top">
+    <!-- Header & Navigation -->
+    <header>
+
+        <nav class="navbar">
+
+            <a href="index.html" class="logo">
+                <img src="images/icons/logo.png" alt="EventAura Logo">
+            </a>
+
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html" id="about-link">About Us</a></li>
+                <li><a href="about.html#reviews" id="testimonials-link">Testimonials</a></li>
+                <li><a href="packages.html">Event Packages</a></li>
+                <li><a href="booking.html" class="active">Booking</a></li>
+                <li><a href="blog.html">Blog</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
+                <li>
+                    <a href="profile.html" class="nav-icon-link" aria-label="Profile">
+                        <img src="images/icons/profile.png" alt="Profile">
+                    </a>
+                </li>
+                <li>
+                    <button type="button" id="themeToggle" class="theme-toggle"
+                            aria-label="Switch to dark mode"><img src="images/icons/moon.svg" id="themeIcon" alt="" width="22" height="22"></button>
+                </li>
+            </ul>
+        </nav>
+
+    </header>
+
+    <!-- Booking Hero -->
+    <section class="booking-hero">
+
+        <div class="booking-hero-content">
+
+            <span>LET'S PLAN SOMETHING BEAUTIFUL</span>
+
+            <h1>Book Your Special Event</h1>
+
+            <p>
+                Share your event details with us and take
+                the first step towards an unforgettable celebration.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- Booking Introduction -->
+    <section class="booking-intro">
+
+        <span class="section-label">START YOUR JOURNEY</span>
+
+        <h2>Let's Bring Your Ideas to Life</h2>
+
+        <p>
+            Complete the booking form below with your event
+            information. We look forward to helping you plan
+            a celebration that matches your vision.
+        </p>
+
+        <!-- Package Assistance -->
+        <div class="package-help">
+
+            <p>Not sure which package to choose?</p>
+
+            <a href="packages.html" class="package-help-btn">
+                Explore Event Packages
+            </a>
+
+        </div>
+
+
+    </section>
+
+
+    <!-- Booking Form Section -->
+    <section class="booking-section">
+
+        <div class="booking-container">
+
+            <div class="booking-form-heading">
+
+                <h2>Event Booking Form</h2>
+
+                <p>
+                    Please provide the following information
+                    to submit your booking request.
+                </p>
+
+            </div>
+
+
+            <div class="saved-tools">
+                <button type="button" class="tool-btn" id="useSaved">Use My Saved Details</button>
+                <button type="button" class="tool-btn" id="clearForm">Clear Form</button>
+            </div>
+            <p class="form-status" id="draftMessage" role="status"></p>
+
+            <form id="bookingForm">
+
+                <!-- Personal Information -->
+                <div class="form-section">
+
+                    <h3>01. Personal Information</h3>
+
+                    <div class="form-grid">
+
+                        <div class="form-group">
+                            <label for="fullName">Full Name *</label>
+
+                            <input type="text"
+                                   id="fullName"
+                                   name="fullName"
+                                   maxlength="60"
+                                   placeholder="Enter your full name"
+                                   required>
+                        </div>
+
+
+                        <div class="form-group">
+                            <label for="email">Email Address *</label>
+
+                            <input type="email"
+                                   id="email"
+                                   name="email"
+                                   maxlength="254"
+                                   placeholder="Enter your email"
+                                   required>
+                        </div>
+
+
+                        <div class="form-group">
+                            <label for="phone">Phone Number *</label>
+
+                            <input type="tel"
+                                   id="phone"
+                                   name="phone"
+                                   maxlength="20"
+                                   placeholder="Enter your phone number"
+                                   required>
+                        </div>
+
+
+                        <div class="form-group">
+                            <label for="location">Event Location *</label>
+
+                            <input type="text"
+                                   id="location"
+                                   name="location"
+                                   maxlength="100"
+                                   placeholder="Enter event location"
+                                   required>
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Event Information -->
+                <div class="form-section">
+
+                    <h3>02. Event Information</h3>
+
+                    <div class="form-grid">
+
+                        <div class="form-group">
+
+                            <label for="eventType">Event Type *</label>
+
+                            <select id="eventType"
+                                    name="eventType"
+                                    required>
+
+                                <option value="">Select event type</option>
+                                <option value="Wedding">Wedding</option>
+                                <option value="Birthday Party">Birthday Party</option>
+                                <option value="Corporate Event">Corporate Event</option>
+                                <option value="Engagement">Engagement</option>
+                                <option value="Other">Other</option>
+
+                            </select>
+
+                        </div>
+
+
+                        <div class="form-group">
+
+                            <label for="package">Select Package *</label>
+
+                            <select id="package"
+                                    name="package"
+                                    required>
+
+                                <option value="">Choose a package</option>
+                                <option value="Dream Wedding Package">Dream Wedding Package</option>
+                                <option value="Birthday Celebration Package">Birthday Celebration Package</option>
+                                <option value="Corporate Event Package">Corporate Event Package</option>
+                                <option value="Premium Celebration Package">Premium Celebration Package</option>
+                                <option value="Custom Package">Custom Package</option>
+
+                            </select>
+
+                        </div>
+
+
+                        <div class="form-group">
+
+                            <label for="eventDate">Event Date *</label>
+
+                            <input type="date"
+                                   id="eventDate"
+                                   name="eventDate"
+                                   required>
+
+                        </div>
+
+
+                        <div class="form-group">
+
+                            <label for="eventTime">Event Time *</label>
+
+                            <input type="time"
+                                   id="eventTime"
+                                   name="eventTime"
+                                   required>
+
+                        </div>
+
+
+                        <div class="form-group">
+
+                            <label for="guests">Number of Guests *</label>
+
+                            <input type="number"
+                                   id="guests"
+                                   name="guests"
+                                   min="1"
+                                   max="1000"
+                                   placeholder="Enter guest count"
+                                   required>
+
+                        </div>
+
+
+                        <div class="form-group">
+
+                            <label for="budget">Estimated Budget</label>
+
+                            <select id="budget" name="budget">
+
+                                <option value="">Select your budget</option>
+                                <option value="Below Rs. 100,000">Below Rs. 100,000</option>
+                                <option value="Rs. 100,000 - 250,000">Rs. 100,000 - 250,000</option>
+                                <option value="Rs. 250,000 - 500,000">Rs. 250,000 - 500,000</option>
+                                <option value="Above Rs. 500,000">Above Rs. 500,000</option>
+                                <option value="Not Decided">Not Decided</option>
+
+                            </select>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Additional Services -->
+                <div class="form-section">
+
+                    <h3>03. Additional Services</h3>
+
+                    <div class="form-group">
+                        <label for="serviceSelect">Add a Service</label>
+                        <div class="add-row">
+                            <select id="serviceSelect"></select>
+                            <button type="button" class="tool-btn" id="addService">Add</button>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="customService">Need something else? (priced after consultation)</label>
+                        <div class="add-row">
+                            <input type="text" id="customService" maxlength="50"
+                                   placeholder="e.g. Fireworks display">
+                            <button type="button" class="tool-btn" id="addCustomService">Add</button>
+                        </div>
+                    </div>
+
+                    <ul class="service-list" id="serviceList" aria-live="polite"></ul>
+                    <p class="no-services" id="noServices">No additional services selected.</p>
+
+                </div>
+
+
+                <!-- Additional Information -->
+                <div class="form-section">
+
+                    <h3>04. Additional Information</h3>
+
+                    <div class="form-group">
+
+                        <label for="requirements">
+                            Special Requirements or Ideas
+                        </label>
+
+                        <textarea id="requirements"
+                                  name="requirements"
+                                  maxlength="500"
+                                  rows="5"
+                                  placeholder="Tell us about your event theme, decorations, preferences, or special requirements..."></textarea>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Live Summary and Budget Calculator -->
+                <div class="booking-summary" id="budgetCalculator">
+
+                    <h3>Booking Summary &amp; Budget Estimate</h3>
+
+                    <dl id="summaryDetails"></dl>
+
+                    <ul class="summary-costs" id="summaryCosts"></ul>
+
+                    <div class="summary-row summary-total" aria-live="polite">
+                        <span>Estimated Total</span>
+                        <strong id="summaryTotal">Rs. 0</strong>
+                    </div>
+
+                    <p class="budget-warning" id="budgetWarning" role="status" hidden></p>
+
+                    <p class="summary-note">
+                        This is an estimate only. Our team will confirm the final price.
+                    </p>
+
+                </div>
+
+
+                <!-- Terms -->
+                <div class="terms-section">
+
+                    <label class="terms-label">
+
+                        <input type="checkbox"
+                               id="terms"
+                               required>
+
+                        <span>
+                            I confirm that the information provided
+                            is correct and agree to be contacted
+                            regarding this booking request.
+                        </span>
+
+                    </label>
+
+                </div>
+
+
+                <!-- Submit -->
+                <div class="booking-submit">
+
+                    <button type="submit" class="booking-submit-btn">
+                        Submit Booking Request
+                    </button>
+
+                    <p id="bookingMessage" class="booking-message"
+                       role="status" aria-live="polite"></p>
+
+                </div>
+
+            </form>
+
+        </div>
+
+    </section>
+
+
+    <!-- Booking Process -->
+    <section class="booking-process">
+
+        <div class="section-heading">
+
+            <span class="section-label">HOW IT WORKS</span>
+
+            <h2>Your Journey to a Perfect Celebration</h2>
+
+            <p>
+                Planning your event with EventAura
+                is simple and convenient.
+            </p>
+
+        </div>
+
+
+        <div class="process-grid">
+
+            <div class="process-card">
+
+                <span class="process-number">01</span>
+
+                <h3>Choose Your Event Package</h3>
+
+                <p>
+                    Explore our event packages and select the one that best 
+                    matches your celebration and budget.
+                </p>
+
+            </div>
+
+
+            <div class="process-card">
+
+                <span class="process-number">02</span>
+
+                <h3>Submit Your Booking Request</h3>
+
+                <p>
+                    Complete our booking form with your event details, preferences 
+                    and contact information.
+                </p>
+
+            </div>
+
+
+            <div class="process-card">
+
+                <span class="process-number">03</span>
+
+                <h3>Get Confirmation from Our Team</h3>
+
+                <p>
+                    Our team will review your request and contact you to discuss 
+                    your event and confirm the arrangements.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <section class="booking-closing">
+
+        <h2>Let's Make Your Moments Unforgettable</h2>
+
+        <p>
+            Every special occasion deserves a beautiful celebration.
+            At EventAura, we are here to turn your ideas into
+            memorable experiences. Let us make your next event
+            truly special!
+        </p>
+
+    </section>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+
+        <div class="footer-container">
+
+            <!-- Brand -->
+            <div class="footer-brand">
+
+                <a href="index.html" class="logo">
+                    <img src="images/icons/logo.png" alt="EventAura Logo">
+                </a>
+
+                <p>
+                    Bringing your celebrations to life with creativity,
+                    elegance and unforgettable experiences.
+                </p>
+
+            </div>
+
+
+            <!-- Explore -->
+            <div class="footer-column">
+
+                <h3>Explore</h3>
+
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="packages.html">Event Packages</a></li>
+                    <li><a href="blog.html">Our Blog</a></li>
+                </ul>
+
+            </div>
+
+
+            <!-- Quick Links -->
+            <div class="footer-column">
+
+                <h3>Quick Links</h3>
+
+                <ul>
+                    <li><a href="booking.html">Book an Event</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                    <li><a href="profile.html">My Profile</a></li>
+                </ul>
+
+            </div>
+
+
+            <!-- Social Media -->
+            <div class="footer-column footer-connect">
+
+                <h3>Follow Us</h3>
+
+                <p>Stay connected with EventAura.</p>
+
+                <div class="footer-socials">
+
+                    <!-- Instagram -->
+                    <a href="https://www.instagram.com/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="Instagram">
+
+                        <img src="images/icons/instagram.png" alt="">
+
+                    </a>
+
+                    <!-- Facebook -->
+                    <a href="https://www.facebook.com/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="Facebook">
+
+                        <img src="images/icons/facebook.png" alt="">
+
+                    </a>
+
+                    <!-- TikTok -->
+                    <a href="https://www.tiktok.com/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="TikTok">
+
+                        <img src="images/icons/tiktok.png" alt="">
+
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- Footer Bottom -->
+        <div class="footer-bottom">
+
+            <p>
+                &copy; 2026 EventAura. All Rights Reserved.
+            </p>
+
+            <p class="footer-credit">
+                Designed with care for your special moments.
+            </p>
+
+            <a href="#top" class="back-to-top"
+            aria-label="Back to top">
+                &uarr;
+            </a>
+
+        </div>
+
+    </footer>  
+
+    <script src="script/navigation.js"></script>
+    <script src="script/data.js"></script>
+    <script src="script/utils.js"></script>
+    <script src="script/booking.js"></script>
+</body>
+</html>
